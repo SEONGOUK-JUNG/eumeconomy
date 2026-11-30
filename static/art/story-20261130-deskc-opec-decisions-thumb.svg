@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 1200 720" role="img">
+<title>OPEC+ 회의 결과: 세 가지 시간표</title>
+<rect width="1200" height="720" fill="#f4f6f8"/>
+<g font-family="Malgun Gothic, sans-serif">
+<text x="56" y="78" font-size="32" font-weight="700" fill="#142f46">OPEC+ 회의 결과: 세 가지 시간표</text>
+<text x="56" y="123" font-size="20" fill="#45576a">2026년 11월 29일 공식 성명 기준 · 생산능력과 실제 생산목표 구분</text>
+<rect x="56" y="190" width="348" height="335" rx="16" fill="white" stroke="#c4d1dc"/>
+<rect x="56" y="190" width="348" height="8" fill="#287f92"/>
+<text x="80" y="245" font-size="25" font-weight="700" fill="#142f46">앞서 정한 12월 목표</text>
+<text x="80" y="305" font-size="21" fill="#334b60">11월 1일: 7개국 결정</text>
+<text x="80" y="353" font-size="21" fill="#334b60">9월 요구 생산수준 유지</text>
+<text x="80" y="401" font-size="21" fill="#334b60">적용월: 2026년 12월</text>
+<rect x="426" y="190" width="348" height="335" rx="16" fill="white" stroke="#c4d1dc"/>
+<rect x="426" y="190" width="348" height="8" fill="#287f92"/>
+<text x="450" y="245" font-size="25" font-weight="700" fill="#142f46">생산능력 추가 협의</text>
+<text x="450" y="305" font-size="21" fill="#334b60">11월 29일: 평가 승인</text>
+<text x="450" y="353" font-size="21" fill="#334b60">일부 국가 추가 검토</text>
+<text x="450" y="401" font-size="21" fill="#334b60">완료 시한: 2027년 3월 말</text>
+<rect x="796" y="190" width="348" height="335" rx="16" fill="white" stroke="#c4d1dc"/>
+<rect x="796" y="190" width="348" height="8" fill="#287f92"/>
+<text x="820" y="245" font-size="25" font-weight="700" fill="#142f46">후속 생산수준 결정</text>
+<text x="820" y="305" font-size="21" fill="#334b60">2027년 6월 6일 정례회의</text>
+<text x="820" y="353" font-size="21" fill="#334b60">시장 여건 허용 시 앞당김</text>
+<text x="820" y="401" font-size="21" fill="#334b60">새 국가별 할당표 미제시</text>
+<text x="56" y="594" font-size="18" fill="#536679">자료: OPEC 11월 1일·29일 성명 · 자체 재구성</text>
+<text x="56" y="629" font-size="18" fill="#536679">별도 7개국 성명은 에너지 시설과 해상 항로 안전 강조 · 유가·증산량 추정 아님</text>
+</g></svg>

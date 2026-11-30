@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">독일 소매판매의 반등 범위</title><desc id="desc">2026년 10월 · 전월비 실질 증감률 · 달력·계절조정 잠정치</desc>
+<rect width="1200" height="760" fill="#f5f3ed"/>
+<g font-family="Malgun Gothic, 맑은 고딕, sans-serif">
+<rect x="48" y="48" width="8" height="88" fill="#176b63"/>
+<text x="80" y="86" font-size="36" font-weight="700" fill="#152b3c">독일 소매판매의 반등 범위</text>
+<text x="80" y="125" font-size="20" fill="#53616b">2026년 10월 · 전월비 실질 증감률 · 달력·계절조정 잠정치</text>
+<rect x="60" y="170" width="1080" height="105" rx="10" fill="white"/>
+<text x="86" y="210" font-size="24" fill="#203846">전체 소매판매</text>
+<text x="86" y="248" font-size="19" fill="#65747e">최근 흐름은 증가</text>
+<text x="1106" y="236" text-anchor="end" font-size="43" font-weight="700" fill="#176b63">+0.5%</text>
+<rect x="60" y="295" width="1080" height="105" rx="10" fill="white"/>
+<text x="86" y="335" font-size="24" fill="#203846">식품</text>
+<text x="86" y="373" font-size="19" fill="#65747e">생활필수품 판매 감소</text>
+<text x="1106" y="361" text-anchor="end" font-size="43" font-weight="700" fill="#176b63">-0.4%</text>
+<rect x="60" y="420" width="1080" height="105" rx="10" fill="white"/>
+<text x="86" y="460" font-size="24" fill="#203846">비식품</text>
+<text x="86" y="498" font-size="19" fill="#65747e">상품별 회복 차이</text>
+<text x="1106" y="486" text-anchor="end" font-size="43" font-weight="700" fill="#176b63">+1.2%</text>
+<rect x="60" y="545" width="1080" height="105" rx="10" fill="white"/>
+<text x="86" y="585" font-size="24" fill="#203846">온라인·통신판매</text>
+<text x="86" y="623" font-size="19" fill="#65747e">상품 분류와 중복 가능</text>
+<text x="1106" y="611" text-anchor="end" font-size="43" font-weight="700" fill="#176b63">+2.6%</text>
+<text x="60" y="716" font-size="18" fill="#53616b">자료: 독일 연방통계청 2026.11.30 발표 · 유통경로는 합산 불가</text>
+</g></svg>

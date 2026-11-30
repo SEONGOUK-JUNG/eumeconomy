@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" role="img" aria-labelledby="title desc">
+<title id="title">중국 11월 PMI: 생산과 주문, 산업별 차이</title>
+<desc id="desc">2026년 11월 중국 국가통계국 계절조정 확산지수. 50은 확대와 위축의 기준선. 제조업 49.4, 생산50.5, 주문49.4, 첨단제조50.9, 고에너지47.5.</desc>
+<rect width="1200" height="1000" fill="#f5f3ed"/>
+<g font-family="Malgun Gothic, 맑은 고딕, sans-serif">
+<rect x="48" y="48" width="8" height="88" fill="#176b63"/>
+<text x="80" y="86" font-size="36" font-weight="700" fill="#152b3c">중국 PMI: 생산 회복과 업종별 차이</text>
+<text x="80" y="125" font-size="21" fill="#53616b">2026년 11월 · 계절조정 확산지수 · 기준선 50 · 증감률 아님</text>
+<rect x="60" y="175" width="500" height="660" rx="12" fill="white"/>
+<text x="84" y="220" font-size="26" font-weight="700" fill="#203846">제조업과 구성 항목</text>
+<text x="84" y="270" font-size="23" fill="#203846">제조업 PMI</text>
+<text x="530" y="270" text-anchor="end" font-size="30" font-weight="700" fill="#a45d38">49.4</text>
+<rect x="84" y="289" width="420" height="20" fill="#edf0ee"/>
+<rect x="84" y="289" width="282.0" height="20" fill="#a45d38"/>
+<line x1="384" y1="281" x2="384" y2="317" stroke="#203846" stroke-width="2"/>
+<text x="84" y="380" font-size="23" fill="#203846">생산</text>
+<text x="530" y="380" text-anchor="end" font-size="30" font-weight="700" fill="#176b63">50.5</text>
+<rect x="84" y="399" width="420" height="20" fill="#edf0ee"/>
+<rect x="84" y="399" width="315.0" height="20" fill="#176b63"/>
+<line x1="384" y1="391" x2="384" y2="427" stroke="#203846" stroke-width="2"/>
+<text x="84" y="490" font-size="23" fill="#203846">신규주문</text>
+<text x="530" y="490" text-anchor="end" font-size="30" font-weight="700" fill="#a45d38">49.4</text>
+<rect x="84" y="509" width="420" height="20" fill="#edf0ee"/>
+<rect x="84" y="509" width="282.0" height="20" fill="#a45d38"/>
+<line x1="384" y1="501" x2="384" y2="537" stroke="#203846" stroke-width="2"/>
+<text x="84" y="600" font-size="23" fill="#203846">고용</text>
+<text x="530" y="600" text-anchor="end" font-size="30" font-weight="700" fill="#a45d38">48.3</text>
+<rect x="84" y="619" width="420" height="20" fill="#edf0ee"/>
+<rect x="84" y="619" width="249.0" height="20" fill="#a45d38"/>
+<line x1="384" y1="611" x2="384" y2="647" stroke="#203846" stroke-width="2"/>
+<text x="84" y="710" font-size="23" fill="#203846">원료재고</text>
+<text x="530" y="710" text-anchor="end" font-size="30" font-weight="700" fill="#a45d38">47.8</text>
+<rect x="84" y="729" width="420" height="20" fill="#edf0ee"/>
+<rect x="84" y="729" width="234.0" height="20" fill="#a45d38"/>
+<line x1="384" y1="721" x2="384" y2="757" stroke="#203846" stroke-width="2"/>
+<text x="84" y="810" font-size="18" fill="#65747e">표시범위 40~54 · 세로표시: 기준선 50</text>
+<rect x="640" y="175" width="500" height="660" rx="12" fill="white"/>
+<text x="664" y="220" font-size="26" font-weight="700" fill="#203846">업종별 PMI</text>
+<text x="664" y="270" font-size="23" fill="#203846">첨단제조</text>
+<text x="1110" y="270" text-anchor="end" font-size="30" font-weight="700" fill="#176b63">50.9</text>
+<rect x="664" y="289" width="420" height="20" fill="#edf0ee"/>
+<rect x="664" y="289" width="327.0" height="20" fill="#176b63"/>
+<line x1="964" y1="281" x2="964" y2="317" stroke="#203846" stroke-width="2"/>
+<text x="664" y="380" font-size="23" fill="#203846">설비제조</text>
+<text x="1110" y="380" text-anchor="end" font-size="30" font-weight="700" fill="#176b63">50.3</text>
+<rect x="664" y="399" width="420" height="20" fill="#edf0ee"/>
+<rect x="664" y="399" width="309.0" height="20" fill="#176b63"/>
+<line x1="964" y1="391" x2="964" y2="427" stroke="#203846" stroke-width="2"/>
+<text x="664" y="490" font-size="23" fill="#203846">소비재</text>
+<text x="1110" y="490" text-anchor="end" font-size="30" font-weight="700" fill="#a45d38">49.3</text>
+<rect x="664" y="509" width="420" height="20" fill="#edf0ee"/>
+<rect x="664" y="509" width="279.0" height="20" fill="#a45d38"/>
+<line x1="964" y1="501" x2="964" y2="537" stroke="#203846" stroke-width="2"/>
+<text x="664" y="600" font-size="23" fill="#203846">고에너지 소비</text>
+<text x="1110" y="600" text-anchor="end" font-size="30" font-weight="700" fill="#a45d38">47.5</text>
+<rect x="664" y="619" width="420" height="20" fill="#edf0ee"/>
+<rect x="664" y="619" width="225.0" height="20" fill="#a45d38"/>
+<line x1="964" y1="611" x2="964" y2="647" stroke="#203846" stroke-width="2"/>
+<text x="664" y="810" font-size="18" fill="#65747e">표시범위 40~54 · 세로표시: 기준선 50</text>
+<text x="60" y="888" font-size="22" fill="#203846">생산 +0.7p × 가중치 25% = 전체 PMI에 약 +0.175p</text>
+<text x="60" y="925" font-size="19" fill="#53616b">공표된 반올림 수치의 근사 계산 · 다른 구성 항목이 일부 상쇄</text>
+<text x="60" y="966" font-size="18" fill="#53616b">자료: 중국 국가통계국 2026.11.30 발표 및 공식 해설 · 범위: 중국 제조업</text>
+</g></svg>

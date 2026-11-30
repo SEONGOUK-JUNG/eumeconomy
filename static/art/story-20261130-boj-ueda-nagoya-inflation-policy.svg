@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">일본은행: 실제 금리와 조건부 계산</title><desc id="desc">2026년 11월 30일 기준 · 연율 · 결정값과 가정 구분</desc>
+<rect width="1200" height="760" fill="#f5f3ed"/>
+<g font-family="Malgun Gothic, 맑은 고딕, sans-serif">
+<rect x="48" y="48" width="8" height="88" fill="#176b63"/>
+<text x="80" y="86" font-size="36" font-weight="700" fill="#152b3c">일본은행: 실제 금리와 조건부 계산</text>
+<text x="80" y="125" font-size="20" fill="#53616b">2026년 11월 30일 기준 · 연율 · 결정값과 가정 구분</text>
+<rect x="60" y="170" width="1080" height="105" rx="10" fill="white"/>
+<text x="86" y="210" font-size="24" fill="#203846">현재 정책금리</text>
+<text x="86" y="248" font-size="19" fill="#65747e">무담보 익일물 콜금리 유도 목표</text>
+<text x="1106" y="236" text-anchor="end" font-size="43" font-weight="700" fill="#176b63">1.25%</text>
+<rect x="60" y="295" width="1080" height="105" rx="10" fill="white"/>
+<text x="86" y="335" font-size="24" fill="#203846">물가안정 목표</text>
+<text x="86" y="373" font-size="19" fill="#65747e">기조적 물가는 여러 자료로 판단</text>
+<text x="1106" y="361" text-anchor="end" font-size="43" font-weight="700" fill="#176b63">2%</text>
+<rect x="60" y="420" width="1080" height="105" rx="10" fill="white"/>
+<text x="86" y="460" font-size="24" fill="#203846">추가 인상 가정</text>
+<text x="86" y="498" font-size="19" fill="#65747e">단순 계산 조건 / 결정 아님</text>
+<text x="1106" y="486" text-anchor="end" font-size="43" font-weight="700" fill="#176b63">+0.25%p</text>
+<rect x="60" y="545" width="1080" height="105" rx="10" fill="white"/>
+<text x="86" y="585" font-size="24" fill="#203846">가정 후 정책금리</text>
+<text x="86" y="623" font-size="19" fill="#65747e">1.25% + 0.25%p / 결정 아님</text>
+<text x="1106" y="611" text-anchor="end" font-size="43" font-weight="700" fill="#176b63">1.50%</text>
+<text x="60" y="716" font-size="18" fill="#53616b">자료: 일본은행 2026.10.30 결정문·2026.11.30 나고야 연설</text>
+</g></svg>
