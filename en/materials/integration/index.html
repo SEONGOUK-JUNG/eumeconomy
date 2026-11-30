@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consumer integration | EumEconomy</title><link rel="canonical" href="https://eumeconomy.com/en/materials/integration/">
+<link rel="stylesheet" href="/static/materials-en.css?v=5647306097ee"><link rel="alternate" type="application/feed+json" title="Critical Materials Briefing" href="/en/materials/feed.json"></head>
+<body class="en-body"><header class="en-header"><a class="en-brand" href="/">이음경제 | EUM ECONOMY</a>
+<nav class="en-nav" aria-label="English navigation"><a href="/">Korean Home</a><a href="/en/materials/">Materials Briefing</a><a href="/en/materials/integration/">Integration</a></nav></header>
+<main class="en-main"><article class="en-article en-prose"><h1>Consumer integration</h1>
+<p>Canonical full-text JSON Feed 1.1 endpoint: <a href="https://eumeconomy.com/en/materials/feed.json">https://eumeconomy.com/en/materials/feed.json</a>.</p>
+<p>Fetch this endpoint on your server and cache responses. If browser requests are denied by CORS, use server-side fetching; browser CORS support is not asserted by this builder.</p>
+<pre><code>import json
+from urllib.request import urlopen
+with urlopen(&#x27;https://eumeconomy.com/en/materials/feed.json&#x27;, timeout=20) as response:
+    feed = json.load(response)
+for item in feed["items"]:
+    print(item["id"], item["date_modified"], item["original_url"])</code></pre>
+<h2>Fields and updates</h2><p>Use stable id as your upsert key, content_hash to detect content changes, and date_modified for updates. Dates include seconds and the KST offset +09:00. date_published is preserved across updates. This is an incremental feed: absence does not authorize deletion.</p>
+<p>Each item includes title, summary, sanitized content_html, content_text, authors, author (including name_ko), canonical url and original_url, tags and material_tags, category, kind, article_type, article_type_label, and source_urls. Render strings as text; apply your own HTML safety policy when displaying content_html.</p>
+<h2>Authorized reuse</h2><p>Full-text reuse is authorized only for Rareearths.app (https://rareearths.app). Show attribution to EumEconomy and Seonguk Jung (정성욱), and a visible canonical link to each original English article. Preserve source links. No blanket license or authorization for other sites, redistribution or sublicensing is granted. Third-party source material remains subject to its own rights. Contact the publisher for additional permission.</p>
+<p><a href="/en/materials/">Back to briefing</a></p></article></main><footer class="en-footer"><a href="/">EumEconomy</a> · Publisher / Editor: Seonguk Jung (정성욱)
+<p>Newspaper registration: 전남광주,아00793 · Registered: 2026-09-16</p>
+<p>Contact: <a href="mailto:news@eumeconomy.com">news@eumeconomy.com</a> · Phone: 010-2343-0117</p>
+<p>© EumEconomy. Reuse only as expressly authorized. <a href="/en/materials/integration/">Reuse terms</a></p></footer></body></html>
