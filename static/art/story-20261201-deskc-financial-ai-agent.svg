@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">금융 AI 에이전트, 위임에서 실행까지</title>
+<desc id="desc">이용자 위임, 권한과 조건 검증, 최종 승인, 거래 실행과 기록 관리. 2027년 단계별 실증 추진 일정.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#298b88" stroke-width="1.6"/></marker></defs>
+<rect width="1200" height="760" fill="#f5f3ec"/>
+<rect width="1200" height="12" fill="#143e49"/>
+<g font-family="Malgun Gothic, 맑은 고딕, sans-serif" fill="#173842">
+<text x="60" y="70" font-size="19" font-weight="700" letter-spacing="2">이음경제 | 금융권 AX</text>
+<text x="60" y="125" font-size="38" font-weight="700">금융 AI, 거래 실행 전에 확인할 것</text>
+<text x="60" y="165" font-size="21" fill="#52646a">자율성은 제한적으로 검증 · 최종 실행 전 이용자 승인 원칙</text>
+<g fill="#ffffff" stroke="#c6d5d3" stroke-width="1.5">
+<rect x="60" y="215" width="240" height="176" rx="12"/>
+<rect x="340" y="215" width="240" height="176" rx="12"/>
+<rect x="620" y="215" width="240" height="176" rx="12"/>
+<rect x="900" y="215" width="240" height="176" rx="12"/>
+</g>
+<g stroke="#298b88" stroke-width="3" marker-end="url(#arrow)"><path d="M306 300H330"/><path d="M586 300H610"/><path d="M866 300H890"/></g>
+<g font-size="19" fill="#298b88" font-weight="700"><text x="82" y="250">01</text><text x="362" y="250">02</text><text x="642" y="250">03</text><text x="922" y="250">04</text></g>
+<g font-size="26" font-weight="700"><text x="82" y="292">이용자 위임</text><text x="362" y="292">권한·조건 검증</text><text x="642" y="292">최종 승인</text><text x="922" y="292">실행·기록</text></g>
+<g font-size="19" fill="#52646a"><text x="82" y="332">범위·조건·한도</text><text x="82" y="362">허용한 행동 확인</text><text x="362" y="332">에이전트 신원</text><text x="362" y="362">거래조건 확인</text><text x="642" y="332">이용자에게 확인</text><text x="642" y="362">승인 후 거래 실행</text><text x="922" y="332">행위 근거·결과</text><text x="922" y="362">사후관리·책임 기준</text></g>
+<text x="60" y="450" font-size="24" font-weight="700">단계별 실증 추진계획</text>
+<path d="M92 511H1108" stroke="#a8bebb" stroke-width="3"/>
+<g fill="#298b88"><circle cx="92" cy="511" r="8"/><circle cx="470" cy="511" r="8"/><circle cx="850" cy="511" r="8"/></g>
+<g font-size="23" font-weight="700"><text x="70" y="555">2026년 12월</text><text x="448" y="555">2027년 1월부터</text><text x="828" y="555">2027년 하반기부터</text></g>
+<g font-size="20" fill="#52646a"><text x="70" y="591">기준·표준 마련 및 검증</text><text x="448" y="591">1단계: 본인계좌 이체 등</text><text x="828" y="591">2단계: 저위험 상품 등</text></g>
+<path d="M60 640H1140" stroke="#c6d5d3"/>
+<text x="60" y="680" font-size="18">자료: 금융위원회, 2026.12.1. 「민관합동 금융권 AX 추진방안」</text>
+<text x="60" y="714" font-size="18" fill="#626d70">실증 예시·추진 일정. 전면 상용화나 관련 법 개정 완료를 뜻하지 않음.</text>
+</g></svg>

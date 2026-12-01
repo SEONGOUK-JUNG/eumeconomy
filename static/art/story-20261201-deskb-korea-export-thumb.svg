@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="420" viewBox="0 0 1080 420" role="img">
+<title>수출 증가와 국내 산업의 연결</title>
+<rect width="1080" height="420" fill="#f6f2e9"/>
+<text x="42" y="66" font-family="Malgun Gothic,sans-serif" font-size="32" font-weight="700" fill="#142d40">수출 증가와 국내 산업의 연결</text>
+<rect x="40" y="126" width="300" height="160" rx="12" fill="#ffffff" stroke="#8ca3ac"/>
+<text x="60" y="182" font-family="Malgun Gothic,sans-serif" font-size="23" fill="#143f4b">통관 수출액</text>
+<text x="60" y="230" font-family="Malgun Gothic,sans-serif" font-size="19" fill="#33464c">가격·제품 구성·출하량</text>
+<path d="M 350 205 h 25 l -8 -7 m 8 7 l -8 7" fill="none" stroke="#335867" stroke-width="3"/>
+<rect x="390" y="126" width="300" height="160" rx="12" fill="#ffffff" stroke="#8ca3ac"/>
+<text x="410" y="182" font-family="Malgun Gothic,sans-serif" font-size="23" fill="#143f4b">국내 생산과 구매</text>
+<text x="410" y="230" font-family="Malgun Gothic,sans-serif" font-size="19" fill="#33464c">수입 원료·장비 비용 구분</text>
+<path d="M 700 205 h 25 l -8 -7 m 8 7 l -8 7" fill="none" stroke="#335867" stroke-width="3"/>
+<rect x="740" y="126" width="300" height="160" rx="12" fill="#ffffff" stroke="#8ca3ac"/>
+<text x="760" y="182" font-family="Malgun Gothic,sans-serif" font-size="23" fill="#143f4b">협력사 매출과 소득</text>
+<text x="760" y="230" font-family="Malgun Gothic,sans-serif" font-size="19" fill="#33464c">검수·지급·투자 회수 확인</text>
+<text x="42" y="343" font-family="Malgun Gothic,sans-serif" font-size="18" fill="#526269">산업통상부 2026년 11월 수출입 발표·공식 브리핑</text>
+<text x="42" y="380" font-family="Malgun Gothic,sans-serif" font-size="17" fill="#526269">개념도 · 단계의 크기는 물량이나 금액의 비중을 뜻하지 않음</text>
+</svg>

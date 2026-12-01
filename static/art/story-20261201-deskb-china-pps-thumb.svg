@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="420" viewBox="0 0 1080 420" role="img">
+<title>PPS 조달가격 비교의 순서</title>
+<rect width="1080" height="420" fill="#f6f2e9"/>
+<text x="42" y="66" font-family="Malgun Gothic,sans-serif" font-size="32" font-weight="700" fill="#142d40">PPS 조달가격 비교의 순서</text>
+<rect x="40" y="126" width="300" height="160" rx="12" fill="#ffffff" stroke="#8ca3ac"/>
+<text x="60" y="182" font-family="Malgun Gothic,sans-serif" font-size="23" fill="#143f4b">원산지와 생산법인</text>
+<text x="60" y="230" font-family="Malgun Gothic,sans-serif" font-size="19" fill="#33464c">계약 판매자와 제조자 구분</text>
+<path d="M 350 205 h 25 l -8 -7 m 8 7 l -8 7" fill="none" stroke="#335867" stroke-width="3"/>
+<rect x="390" y="126" width="300" height="160" rx="12" fill="#ffffff" stroke="#8ca3ac"/>
+<text x="410" y="182" font-family="Malgun Gothic,sans-serif" font-size="23" fill="#143f4b">제품 범위와 적용 세율</text>
+<text x="410" y="230" font-family="Malgun Gothic,sans-serif" font-size="19" fill="#33464c">PPS 조성물·개별 기업 확인</text>
+<path d="M 700 205 h 25 l -8 -7 m 8 7 l -8 7" fill="none" stroke="#335867" stroke-width="3"/>
+<rect x="740" y="126" width="300" height="160" rx="12" fill="#ffffff" stroke="#8ca3ac"/>
+<text x="760" y="182" font-family="Malgun Gothic,sans-serif" font-size="23" fill="#143f4b">실제 조달 조건</text>
+<text x="760" y="230" font-family="Malgun Gothic,sans-serif" font-size="19" fill="#33464c">통관세금·품질 검증·납기</text>
+<text x="42" y="343" font-family="Malgun Gothic,sans-serif" font-size="18" fill="#526269">중국 상무부 2026년 제62호 공고 · 2026-12-01 시행</text>
+<text x="42" y="380" font-family="Malgun Gothic,sans-serif" font-size="17" fill="#526269">개념도 · 단계의 크기는 물량이나 금액의 비중을 뜻하지 않음</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="620" viewBox="0 0 1080 620" role="img" aria-labelledby="title desc">
+<title id="title">미국 AI 반도체 공급망의 공정 연결</title>
+<desc id="desc">전공정의 연산칩, 인터포저, 메모리가 조립 및 검사와 고객 승인을 거쳐야 출하 가능한 완성품이 된다. 공개 계약은 모든 제품의 공정 연결 완료를 의미하지 않는다.</desc>
+<rect width="1080" height="620" fill="#f5f2e9"/>
+<g font-family="Malgun Gothic,sans-serif" fill="#193344">
+<text x="40" y="62" font-size="32" font-weight="700">AI 반도체 공급망…공장보다 공정의 연결</text>
+<text x="40" y="103" font-size="19">기업별 역할 비교 · 특정 고객 제품의 확정된 제조경로를 뜻하지 않음</text>
+<g fill="#fff" stroke="#8ca7ad" stroke-width="2">
+<rect x="40" y="146" width="300" height="140" rx="12"/>
+<rect x="390" y="146" width="300" height="140" rx="12"/>
+<rect x="740" y="146" width="300" height="140" rx="12"/>
+<rect x="215" y="364" width="650" height="116" rx="12"/>
+</g>
+<text x="64" y="193" font-size="26">연산용 칩</text>
+<text x="64" y="236" font-size="20">전공정 제조·개별 검사</text>
+<text x="414" y="193" font-size="26">인터포저</text>
+<text x="414" y="236" font-size="20">배선·접합·전력 조건</text>
+<text x="764" y="193" font-size="26">HBM 메모리</text>
+<text x="764" y="236" font-size="20">제품 규격·납품 일정</text>
+<g fill="none" stroke="#345d68" stroke-width="3">
+<path d="M190 286 V324 H890 V286 M540 286 V364 M531 352 L540 364 L549 352"/>
+</g>
+<text x="249" y="410" font-size="26">조립·검사·고객 승인</text>
+<text x="249" y="451" font-size="20">공정 간 호환성 + 검증된 양품 + 일정 일치 → 완성품 출하</text>
+<text x="40" y="533" font-size="18">근거: GF·TSMC 계약 및 GF 실적자료, TSMC·앰코 협력, TSMC·인텔 기술자료</text>
+<text x="40" y="572" font-size="18">2026-12-01 19시판 · 개념도, 면적과 거리는 생산량·원가 비중이 아님</text>
+</g></svg>

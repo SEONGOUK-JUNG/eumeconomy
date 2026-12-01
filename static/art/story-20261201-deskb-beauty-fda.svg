@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="420" viewBox="0 0 1080 420" role="img">
+<title>시설 검색과 제품 실사의 구분</title>
+<rect width="1080" height="420" fill="#f6f2e9"/>
+<text x="42" y="66" font-family="Malgun Gothic,sans-serif" font-size="32" font-weight="700" fill="#142d40">시설 검색과 제품 실사의 구분</text>
+<rect x="40" y="126" width="300" height="160" rx="12" fill="#ffffff" stroke="#8ca3ac"/>
+<text x="60" y="182" font-family="Malgun Gothic,sans-serif" font-size="23" fill="#143f4b">시설 식별정보 대조</text>
+<text x="60" y="230" font-family="Malgun Gothic,sans-serif" font-size="19" fill="#33464c">명칭·주소·FEI 확인</text>
+<path d="M 350 205 h 25 l -8 -7 m 8 7 l -8 7" fill="none" stroke="#335867" stroke-width="3"/>
+<rect x="390" y="126" width="300" height="160" rx="12" fill="#ffffff" stroke="#8ca3ac"/>
+<text x="410" y="182" font-family="Malgun Gothic,sans-serif" font-size="23" fill="#143f4b">현재 납품 이력 연결</text>
+<text x="410" y="230" font-family="Malgun Gothic,sans-serif" font-size="19" fill="#33464c">생산 배치·거점 변경 대조</text>
+<path d="M 700 205 h 25 l -8 -7 m 8 7 l -8 7" fill="none" stroke="#335867" stroke-width="3"/>
+<rect x="740" y="126" width="300" height="160" rx="12" fill="#ffffff" stroke="#8ca3ac"/>
+<text x="760" y="182" font-family="Malgun Gothic,sans-serif" font-size="23" fill="#143f4b">별도 제품 실사</text>
+<text x="760" y="230" font-family="Malgun Gothic,sans-serif" font-size="19" fill="#33464c">시험·품질·계약 책임 검토</text>
+<text x="42" y="343" font-family="Malgun Gothic,sans-serif" font-size="18" fill="#526269">FDA 2026-11-30 포털 발표 및 공개 검색 안내</text>
+<text x="42" y="380" font-family="Malgun Gothic,sans-serif" font-size="17" fill="#526269">개념도 · 단계의 크기는 물량이나 금액의 비중을 뜻하지 않음</text>
+</svg>
