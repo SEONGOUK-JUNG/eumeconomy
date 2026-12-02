@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+<title id="title">아르테상스…기업가치와 예상 이익</title>
+<desc id="desc">푸이그 2026년 11월 27일 발표. 아르테상스 2027년 3월 종료 회계연도 예상치와 기업가치 대비 배수. 인수 종결 실적이나 회수기간이 아님.</desc>
+<rect width="960" height="640" fill="#f4f1e9"/>
+<path d="M48 32H912" stroke="#623e55" stroke-width="8"/>
+<text x="48" y="91" font-family="Malgun Gothic, sans-serif" font-size="34" fill="#382b34">아르테상스…기업가치와 예상 이익</text>
+<text x="48" y="133" font-family="Malgun Gothic, sans-serif" font-size="22" fill="#382b34">전망기간: 2026~2027 회계연도 · 2027-03-31 종료</text>
+<rect x="48" y="174" width="864" height="56" rx="5" fill="#ffffff"/>
+<text x="68" y="209" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#382b34">전체 기업가치 EV</text>
+<text x="475" y="209" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#382b34">19억 달러 · 100% 기준</text>
+<rect x="48" y="240" width="864" height="56" rx="5" fill="#ebe3e8"/>
+<text x="68" y="275" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#382b34">예상 매출</text>
+<text x="475" y="275" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#382b34">4억 2,000만~4억 4,000만 달러</text>
+<rect x="48" y="306" width="864" height="56" rx="5" fill="#ffffff"/>
+<text x="68" y="341" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#382b34">예상 EBITDA</text>
+<text x="475" y="341" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#382b34">1억 8,000만~1억 9,000만 달러</text>
+<rect x="48" y="372" width="864" height="56" rx="5" fill="#ebe3e8"/>
+<text x="68" y="407" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#382b34">EV ÷ 예상 매출</text>
+<text x="475" y="407" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#382b34">4.32~4.52배</text>
+<rect x="48" y="438" width="864" height="56" rx="5" fill="#ffffff"/>
+<text x="68" y="473" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#382b34">EV ÷ 예상 EBITDA</text>
+<text x="475" y="473" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#382b34">10.00~10.56배</text>
+<text x="48" y="554" font-family="Malgun Gothic, sans-serif" font-size="19" fill="#382b34">출처: 푸이그 · 2026-11-27 인수 발표 및 설명자료</text>
+<text x="48" y="588" font-family="Malgun Gothic, sans-serif" font-size="19" fill="#382b34">매출·EBITDA는 예상치 · 배수는 계산값 · 지분대금 회수기간 아님</text>
+</svg>

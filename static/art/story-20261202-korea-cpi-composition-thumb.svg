@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+<title id="title">11월 물가…품목별로 다른 부담</title>
+<desc id="desc">2026년 11월 · 전년 동월 대비 · 단위 %; 소비자물가 전체 +2.7; 근원: 식료품·에너지 제외 +2.9; 생활물가 +2.3; 신선식품 −7.4; 공업제품 +4.2; 개인서비스 +3.5</desc>
+<rect width="960" height="640" fill="#f4f1e9"/>
+<path d="M48 32H912" stroke="#173c45" stroke-width="8"/>
+<text x="48" y="91" font-family="Malgun Gothic, sans-serif" font-size="34" fill="#173c45">11월 물가…품목별로 다른 부담</text>
+<text x="48" y="135" font-family="Malgun Gothic, sans-serif" font-size="21" fill="#173c45">2026년 11월 · 전년 동월 대비 · 단위 %</text>
+<rect x="48" y="174" width="864" height="46" rx="5" fill="#ffffff"/>
+<text x="70" y="208" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#173c45">소비자물가 전체</text>
+<text x="565" y="208" font-family="Malgun Gothic, sans-serif" font-size="25" fill="#173c45">+2.7</text>
+<rect x="48" y="230" width="864" height="46" rx="5" fill="#e6edeb"/>
+<text x="70" y="264" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#173c45">근원: 식료품·에너지 제외</text>
+<text x="565" y="264" font-family="Malgun Gothic, sans-serif" font-size="25" fill="#173c45">+2.9</text>
+<rect x="48" y="286" width="864" height="46" rx="5" fill="#ffffff"/>
+<text x="70" y="320" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#173c45">생활물가</text>
+<text x="565" y="320" font-family="Malgun Gothic, sans-serif" font-size="25" fill="#173c45">+2.3</text>
+<rect x="48" y="342" width="864" height="46" rx="5" fill="#e6edeb"/>
+<text x="70" y="376" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#173c45">신선식품</text>
+<text x="565" y="376" font-family="Malgun Gothic, sans-serif" font-size="25" fill="#173c45">−7.4</text>
+<rect x="48" y="398" width="864" height="46" rx="5" fill="#ffffff"/>
+<text x="70" y="432" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#173c45">공업제품</text>
+<text x="565" y="432" font-family="Malgun Gothic, sans-serif" font-size="25" fill="#173c45">+4.2</text>
+<rect x="48" y="454" width="864" height="46" rx="5" fill="#e6edeb"/>
+<text x="70" y="488" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#173c45">개인서비스</text>
+<text x="565" y="488" font-family="Malgun Gothic, sans-serif" font-size="25" fill="#173c45">+3.5</text>
+<text x="48" y="554" font-family="Malgun Gothic, sans-serif" font-size="19" fill="#173c45">출처: 국가데이터처 · 2026-12-02 발표</text>
+<text x="48" y="588" font-family="Malgun Gothic, sans-serif" font-size="19" fill="#173c45">각 지수의 상승률이며 전체 물가 기여도가 아님</text>
+</svg>
