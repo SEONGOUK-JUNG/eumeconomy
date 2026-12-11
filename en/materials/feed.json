@@ -12,6 +12,139 @@
   ],
   "items": [
     {
+      "id": "eum-en-2026-12-11-vianode-graphite-scale-up",
+      "slug": "vianode-graphite-scale-up",
+      "title": "Vianode’s graphite projects gain EU strategic status amid Canadian expansion",
+      "summary": "Battery makers can assess the consistency of synthetic graphite from Vianode’s operating plant in Norway. The much larger Ontario project will have to demonstrate that successive lines can deliver consistent anode material at scale.",
+      "author": {
+        "name": "BRIDGE GROUP",
+        "name_ko": "브릿지그룹"
+      },
+      "authors": [
+        {
+          "name": "BRIDGE GROUP",
+          "name_ko": "브릿지그룹"
+        }
+      ],
+      "content_html": "<p>Two synthetic graphite plants selected for strategic status by the European Commission illustrate the scale of the manufacturing challenge facing battery suppliers. Vianode’s Canadian project could eventually have 75 times the annual capacity of its first industrial facility in Norway. Customers will need evidence that material made at that scale behaves consistently on their electrode lines.</p>\n<p>Vianode announced the designations under the European Union’s Critical Raw Materials Act on December 8. Batteries International reported the selections on Thursday. Both facilities lie outside the EU, one in Herøya in southern Norway and the other in St. Thomas, Ontario.</p>\n<p>Via ONE has operated in Norway since 2024. Vianode puts its expected annual capacity at about 2,000 tonnes. The designation covers graphite processing and recycling at the site. Via TWO is under construction in Ontario, where the company sees potential for as much as 150,000 tonnes a year after several stages of expansion.</p>\n<h2>How much graphite buyers could secure during expansion</h2>\n<p>The two capacity figures refer to different points in the life of a factory. The smaller one describes the expected production capability of an operating plant. The larger one assumes the Canadian expansion proceeds through its successive stages. Adding them together would overstate what a purchasing manager can order today.</p>\n<p>Consider a customer planning to buy 1,500 tonnes a year. That would absorb three quarters of the Norwegian plant’s stated capacity but only 1% of the Canadian plant’s maximum planned capacity. Neither percentage indicates how much material the customer could secure. The answer depends on the capacity of the lines in service, their yield on the specified grade and the volumes already reserved for other buyers.</p>\n<p>During commissioning, even a small share of the Canadian plant’s planned capacity could represent much of one line’s output. A buyer counting on monthly deliveries would need to know how much the supplier expects to ship each month in the first year.</p>\n<h2>Why battery makers test graphite from each new line</h2>\n<p>Battery manufacturers can use trial batches from an operating facility to assess particle size distribution, purity and the amount of material that can be packed into a given electrode volume. Those properties affect how the powder mixes with binder, how evenly the slurry coats the current collector and how the electrode responds to compression.</p>\n<p>A change in the distribution of particle sizes can alter slurry viscosity even if a chemical assay shows the same carbon purity. The customer may have to adjust the solids content or coating speed. Either change affects the cost of producing an electrode, which is why the price per tonne of graphite is only one part of a supplier comparison.</p>\n<p>A useful qualification programme would compare several lots from each new production line against material already accepted by the customer. An average across the plant could obscure a line whose output varies more widely. The supplier and cell manufacturer can agree in advance on which changes require repeat testing and how to trace affected batches.</p>\n<p>Recycling adds another question at Herøya. A buyer seeking recycled content will need a documented route from recovered feed to the grade delivered, including the treatment of impurities. The scope of the EU designation alone provides no percentage of recycled material in an individual shipment.</p>\n<p>The Norwegian operation gives Vianode a place to establish a performance history while it expands in Canada. For cell makers weighing a second source, the next commercially useful disclosure would pair a commissioning schedule for the first Canadian lines with the quantities customers have approved for use. That pairing would show how quickly the Canadian project can reduce reliance on existing suppliers.</p>",
+      "content_text": "Two synthetic graphite plants selected for strategic status by the European Commission illustrate the scale of the manufacturing challenge facing battery suppliers. Vianode’s Canadian project could eventually have 75 times the annual capacity of its first industrial facility in Norway. Customers will need evidence that material made at that scale behaves consistently on their electrode lines. Vianode announced the designations under the European Union’s Critical Raw Materials Act on December 8. Batteries International reported the selections on Thursday. Both facilities lie outside the EU, one in Herøya in southern Norway and the other in St. Thomas, Ontario. Via ONE has operated in Norway since 2024. Vianode puts its expected annual capacity at about 2,000 tonnes. The designation covers graphite processing and recycling at the site. Via TWO is under construction in Ontario, where the company sees potential for as much as 150,000 tonnes a year after several stages of expansion. How much graphite buyers could secure during expansion The two capacity figures refer to different points in the life of a factory. The smaller one describes the expected production capability of an operating plant. The larger one assumes the Canadian expansion proceeds through its successive stages. Adding them together would overstate what a purchasing manager can order today. Consider a customer planning to buy 1,500 tonnes a year. That would absorb three quarters of the Norwegian plant’s stated capacity but only 1% of the Canadian plant’s maximum planned capacity. Neither percentage indicates how much material the customer could secure. The answer depends on the capacity of the lines in service, their yield on the specified grade and the volumes already reserved for other buyers. During commissioning, even a small share of the Canadian plant’s planned capacity could represent much of one line’s output. A buyer counting on monthly deliveries would need to know how much the supplier expects to ship each month in the first year. Why battery makers test graphite from each new line Battery manufacturers can use trial batches from an operating facility to assess particle size distribution, purity and the amount of material that can be packed into a given electrode volume. Those properties affect how the powder mixes with binder, how evenly the slurry coats the current collector and how the electrode responds to compression. A change in the distribution of particle sizes can alter slurry viscosity even if a chemical assay shows the same carbon purity. The customer may have to adjust the solids content or coating speed. Either change affects the cost of producing an electrode, which is why the price per tonne of graphite is only one part of a supplier comparison. A useful qualification programme would compare several lots from each new production line against material already accepted by the customer. An average across the plant could obscure a line whose output varies more widely. The supplier and cell manufacturer can agree in advance on which changes require repeat testing and how to trace affected batches. Recycling adds another question at Herøya. A buyer seeking recycled content will need a documented route from recovered feed to the grade delivered, including the treatment of impurities. The scope of the EU designation alone provides no percentage of recycled material in an individual shipment. The Norwegian operation gives Vianode a place to establish a performance history while it expands in Canada. For cell makers weighing a second source, the next commercially useful disclosure would pair a commissioning schedule for the first Canadian lines with the quantities customers have approved for use. That pairing would show how quickly the Canadian project can reduce reliance on existing suppliers.",
+      "url": "https://eumeconomy.com/en/materials/vianode-graphite-scale-up/",
+      "original_url": "https://eumeconomy.com/en/materials/vianode-graphite-scale-up/",
+      "tags": [
+        "Vianode",
+        "Herøya",
+        "St. Thomas",
+        "anodes",
+        "battery qualification"
+      ],
+      "material_tags": [
+        "Vianode",
+        "Herøya",
+        "St. Thomas",
+        "anodes",
+        "battery qualification"
+      ],
+      "category": "High-Purity Materials",
+      "kind": "analysis",
+      "article_type": "analysis",
+      "article_type_label": "ANALYSIS",
+      "source_urls": [
+        "https://www.vianode.com/news/vianodes-via-one-and-via-two-selected-as-eu-strategic-projects",
+        "https://www.batteriesinternational.com/news/eu-strategic-status-for-projects-to-reduce-reliance-on-chinese-imports-for-evs-batteries/"
+      ],
+      "content_hash": "9f59c1c9bacbc6ff20def126d144aa87db91d215ff833445168eb72e7c20d40e",
+      "date_published": "2026-12-11T19:18:17+09:00",
+      "date_modified": "2026-12-11T19:18:17+09:00"
+    },
+    {
+      "id": "eum-en-2026-12-11-mcilvenna-bay-copper-zinc-mix",
+      "slug": "mcilvenna-bay-copper-zinc-mix",
+      "title": "McIlvenna Bay estimates put Bridge ahead in copper grade and Tesla in zinc grade",
+      "summary": "Bridge has the higher copper grade while the larger Tesla deposit contains more copper overall. The balance between the two metals will shape work on potential shared processing at McIlvenna Bay.",
+      "author": {
+        "name": "BRIDGE GROUP",
+        "name_ko": "브릿지그룹"
+      },
+      "authors": [
+        {
+          "name": "BRIDGE GROUP",
+          "name_ko": "브릿지그룹"
+        }
+      ],
+      "content_html": "<p>A tonne of mineralized rock from the Bridge zone in Saskatchewan contains about two thirds more copper on average than a tonne from nearby Tesla, according to initial resource estimates released by Eldorado Gold on Thursday. Tesla still accounts for more than four fifths of the copper implied by the two estimates because of its much larger size.</p>\n<p>The contrast will matter as Eldorado evaluates whether the deposits could share infrastructure at its McIlvenna Bay complex. Both estimates are in the inferred category and are effective as of September 30, 2026. The company said further drilling and technical studies would be needed to establish what role either deposit might play in longer-term development.</p>\n<p>Eldorado estimated 37.6 million tonnes at Tesla averaging 0.70% copper and 5.65% zinc. Bridge contains an estimated 4.8 million tonnes at 1.16% copper and 3.49% zinc. The deposits also contain lead, silver and gold.</p>\n<h2>More copper per tonne at Bridge, more copper overall at Tesla</h2>\n<p>Eldorado reported 264,000 tonnes of contained copper at Tesla and 56,000 tonnes at Bridge. The corresponding estimates for zinc are 2,125,000 tonnes and 169,000 tonnes. These calculations describe metal in the ground before mining losses, dilution or processing. They cannot be used as a forecast of sales.</p>\n<p>A comparison at equal tonnage shows why the two zones could make different demands on a processing plant. At reported average grades, 1,000 tonnes of Tesla material would contain 7 tonnes of copper and 56.5 tonnes of zinc. The same mass from Bridge would contain 11.6 tonnes of copper and 34.9 tonnes of zinc.</p>\n<p>Substituting Bridge material for Tesla material in this example would add 4.6 tonnes of contained copper while reducing contained zinc by 21.6 tonnes. The comparison assumes the material reflects the average grade of each resource. Real production would vary with the sequence in which individual mining areas were developed.</p>\n<p>The zinc difference is large enough to affect how an operator assesses the use of shared equipment. A mill may be able to grind the same weight of rock each day while producing very different quantities of each concentrate. Flotation tests would help establish how efficiently the plant could separate the metals and whether the resulting products would meet customer specifications.</p>\n<h2>What a smelter would need to know</h2>\n<p>The two resources contain different amounts of precious metals as well. Tesla averages 40.29 grams of silver per tonne and Bridge 21.31 grams. Gold grades are 0.39 grams and 0.25 grams per tonne respectively. An economic comparison would need to establish which concentrate carries those metals and how much a smelter would pay for them.</p>\n<p>A smelter might pay for silver only if the concentrate contains more than a specified amount. Silver left in processing waste earns the miner nothing. Even when two ores contain the same amount of silver per tonne, revenue can vary with how much silver the mill recovers and what the contract pays.</p>\n<p>Proximity could reduce the need to duplicate infrastructure if future mine plans allow the two deposits to use common facilities. Whether that would mean more annual metal sales or a longer operating life depends on available capacity. A plant already operating at its practical limit would have to displace other feed or expand to accommodate additional material.</p>\n<p>For copper and zinc buyers, the most useful next results would show how recovery and concentrate quality change across representative samples from each zone. A development study could then compare the cost of adapting existing facilities with the value of the additional metal they could deliver. The initial estimates establish the scale of that work and the markedly different mix of metals it will have to address.</p>",
+      "content_text": "A tonne of mineralized rock from the Bridge zone in Saskatchewan contains about two thirds more copper on average than a tonne from nearby Tesla, according to initial resource estimates released by Eldorado Gold on Thursday. Tesla still accounts for more than four fifths of the copper implied by the two estimates because of its much larger size. The contrast will matter as Eldorado evaluates whether the deposits could share infrastructure at its McIlvenna Bay complex. Both estimates are in the inferred category and are effective as of September 30, 2026. The company said further drilling and technical studies would be needed to establish what role either deposit might play in longer-term development. Eldorado estimated 37.6 million tonnes at Tesla averaging 0.70% copper and 5.65% zinc. Bridge contains an estimated 4.8 million tonnes at 1.16% copper and 3.49% zinc. The deposits also contain lead, silver and gold. More copper per tonne at Bridge, more copper overall at Tesla Eldorado reported 264,000 tonnes of contained copper at Tesla and 56,000 tonnes at Bridge. The corresponding estimates for zinc are 2,125,000 tonnes and 169,000 tonnes. These calculations describe metal in the ground before mining losses, dilution or processing. They cannot be used as a forecast of sales. A comparison at equal tonnage shows why the two zones could make different demands on a processing plant. At reported average grades, 1,000 tonnes of Tesla material would contain 7 tonnes of copper and 56.5 tonnes of zinc. The same mass from Bridge would contain 11.6 tonnes of copper and 34.9 tonnes of zinc. Substituting Bridge material for Tesla material in this example would add 4.6 tonnes of contained copper while reducing contained zinc by 21.6 tonnes. The comparison assumes the material reflects the average grade of each resource. Real production would vary with the sequence in which individual mining areas were developed. The zinc difference is large enough to affect how an operator assesses the use of shared equipment. A mill may be able to grind the same weight of rock each day while producing very different quantities of each concentrate. Flotation tests would help establish how efficiently the plant could separate the metals and whether the resulting products would meet customer specifications. What a smelter would need to know The two resources contain different amounts of precious metals as well. Tesla averages 40.29 grams of silver per tonne and Bridge 21.31 grams. Gold grades are 0.39 grams and 0.25 grams per tonne respectively. An economic comparison would need to establish which concentrate carries those metals and how much a smelter would pay for them. A smelter might pay for silver only if the concentrate contains more than a specified amount. Silver left in processing waste earns the miner nothing. Even when two ores contain the same amount of silver per tonne, revenue can vary with how much silver the mill recovers and what the contract pays. Proximity could reduce the need to duplicate infrastructure if future mine plans allow the two deposits to use common facilities. Whether that would mean more annual metal sales or a longer operating life depends on available capacity. A plant already operating at its practical limit would have to displace other feed or expand to accommodate additional material. For copper and zinc buyers, the most useful next results would show how recovery and concentrate quality change across representative samples from each zone. A development study could then compare the cost of adapting existing facilities with the value of the additional metal they could deliver. The initial estimates establish the scale of that work and the markedly different mix of metals it will have to address.",
+      "url": "https://eumeconomy.com/en/materials/mcilvenna-bay-copper-zinc-mix/",
+      "original_url": "https://eumeconomy.com/en/materials/mcilvenna-bay-copper-zinc-mix/",
+      "tags": [
+        "Saskatchewan",
+        "McIlvenna Bay",
+        "Tesla deposit",
+        "Bridge Zone",
+        "Eldorado Gold"
+      ],
+      "material_tags": [
+        "Saskatchewan",
+        "McIlvenna Bay",
+        "Tesla deposit",
+        "Bridge Zone",
+        "Eldorado Gold"
+      ],
+      "category": "Critical Minerals",
+      "kind": "analysis",
+      "article_type": "analysis",
+      "article_type_label": "ANALYSIS",
+      "source_urls": [
+        "https://www.globenewswire.com/news-release/2026/12/10/3418921/0/en/eldorado-gold-announces-inaugural-inferred-mineral-resources-at-the-tesla-and-bridge-zones-expanding-growth-potential-at-mcilvenna-bay-complex.html"
+      ],
+      "content_hash": "40c95549cab4b61fa329a6d27510aaaf205d2267030f5b034cb26336fd78353e",
+      "date_published": "2026-12-11T19:18:17+09:00",
+      "date_modified": "2026-12-11T19:18:17+09:00"
+    },
+    {
+      "id": "eum-en-2026-12-11-global-lithium-titan-clearance",
+      "slug": "global-lithium-titan-clearance",
+      "title": "Australia clears Titan’s bid for Global Lithium ahead of shareholder vote",
+      "summary": "A second Australian regulatory condition has been met. The proposed cash acquisition would change control of the Manna project, while decisions on development and sales remain separate.",
+      "author": {
+        "name": "BRIDGE GROUP",
+        "name_ko": "브릿지그룹"
+      },
+      "authors": [
+        {
+          "name": "BRIDGE GROUP",
+          "name_ko": "브릿지그룹"
+        }
+      ],
+      "content_html": "<p>Australia has raised no objection on foreign investment grounds to Titan Australia Mining’s proposed acquisition of Global Lithium Resources. Global Lithium shareholders will vote on the deal on December 22. If the acquisition goes through, eligible shareholders will receive A$1.15 per share in cash.</p>\n<p>Global Lithium said on Friday that Titan had received written confirmation of the federal government’s position. Earlier this month the Australian Competition and Consumer Commission granted a waiver of the requirement to notify it of the deal. The two decisions satisfy separate conditions in the agreement to buy all of Global Lithium’s shares.</p>\n<p>The company still needs shareholder and court approval. The meeting is scheduled for 10 a.m. in Western Australia on December 22. A favorable vote would allow the company to seek the court order required to put the scheme into effect.</p>\n<h2>The offer premium and Global Lithium’s implied equity value</h2>\n<p>The scheme booklet provides for A$1.15 a share in cash. Global Lithium closed at A$0.665 on September 18, the date the company uses to measure its share price before the market learned of the offer. The difference of 48.5 Australian cents represents a premium of about 73%.</p>\n<p>At the offer price, a holder of 10,000 eligible shares would receive A$11,500 if the deal closes. Those shares were worth A$6,650 at the September 18 close. For investors who bought later, the gain or loss depends on the price they paid.</p>\n<p>Global Lithium put the implied value of its equity on a fully diluted basis at about A$332 million. Dividing that figure by the tonnes in the Manna resource would produce a misleading measure of what Titan is paying for lithium. Titan would acquire the entire company, including its assets and liabilities. A resource estimate describes mineralized rock. The eventual volume of concentrate available for sale depends on the mine plan and the proportion of lithium recovered in processing.</p>\n<h2>What the takeover would mean for potential buyers of Manna concentrate</h2>\n<p>A purchaser of all the shares can influence the order in which development capital is committed. A lithium converter that needs shipments from a new supplier faces a different set of decisions. It needs to know when representative samples of concentrate will be available for trials, who can commit to future deliveries and how much output will be available to new customers after the supplier meets its existing commitments.</p>\n<p>The distinction matters when comparing a takeover with a financing agreement that includes a right to purchase output. An equity purchase transfers ownership on closing. Under an offtake agreement the parties specify the conditions under which a customer can call for shipments. The regulatory notices issued this month provide no new shipment schedule for a converter to incorporate into its purchasing plan.</p>\n<p>The vote will give buyers a clearer idea of who could decide when to invest in Manna. To judge how long they may need alternative suppliers, buyers would still need a development schedule backed by financing and test results.</p>",
+      "content_text": "Australia has raised no objection on foreign investment grounds to Titan Australia Mining’s proposed acquisition of Global Lithium Resources. Global Lithium shareholders will vote on the deal on December 22. If the acquisition goes through, eligible shareholders will receive A$1.15 per share in cash. Global Lithium said on Friday that Titan had received written confirmation of the federal government’s position. Earlier this month the Australian Competition and Consumer Commission granted a waiver of the requirement to notify it of the deal. The two decisions satisfy separate conditions in the agreement to buy all of Global Lithium’s shares. The company still needs shareholder and court approval. The meeting is scheduled for 10 a.m. in Western Australia on December 22. A favorable vote would allow the company to seek the court order required to put the scheme into effect. The offer premium and Global Lithium’s implied equity value The scheme booklet provides for A$1.15 a share in cash. Global Lithium closed at A$0.665 on September 18, the date the company uses to measure its share price before the market learned of the offer. The difference of 48.5 Australian cents represents a premium of about 73%. At the offer price, a holder of 10,000 eligible shares would receive A$11,500 if the deal closes. Those shares were worth A$6,650 at the September 18 close. For investors who bought later, the gain or loss depends on the price they paid. Global Lithium put the implied value of its equity on a fully diluted basis at about A$332 million. Dividing that figure by the tonnes in the Manna resource would produce a misleading measure of what Titan is paying for lithium. Titan would acquire the entire company, including its assets and liabilities. A resource estimate describes mineralized rock. The eventual volume of concentrate available for sale depends on the mine plan and the proportion of lithium recovered in processing. What the takeover would mean for potential buyers of Manna concentrate A purchaser of all the shares can influence the order in which development capital is committed. A lithium converter that needs shipments from a new supplier faces a different set of decisions. It needs to know when representative samples of concentrate will be available for trials, who can commit to future deliveries and how much output will be available to new customers after the supplier meets its existing commitments. The distinction matters when comparing a takeover with a financing agreement that includes a right to purchase output. An equity purchase transfers ownership on closing. Under an offtake agreement the parties specify the conditions under which a customer can call for shipments. The regulatory notices issued this month provide no new shipment schedule for a converter to incorporate into its purchasing plan. The vote will give buyers a clearer idea of who could decide when to invest in Manna. To judge how long they may need alternative suppliers, buyers would still need a development schedule backed by financing and test results.",
+      "url": "https://eumeconomy.com/en/materials/global-lithium-titan-clearance/",
+      "original_url": "https://eumeconomy.com/en/materials/global-lithium-titan-clearance/",
+      "tags": [
+        "Western Australia",
+        "Manna",
+        "Global Lithium",
+        "Titan Australia Mining"
+      ],
+      "material_tags": [
+        "Western Australia",
+        "Manna",
+        "Global Lithium",
+        "Titan Australia Mining"
+      ],
+      "category": "Supply Chains",
+      "kind": "analysis",
+      "article_type": "analysis",
+      "article_type_label": "ANALYSIS",
+      "source_urls": [
+        "https://www.marketindex.com.au/asx/gl1/announcements/firb-approval-received-for-titan-scheme-6A1360070",
+        "https://announcements.asx.com.au/asxpdf/20261201/pdf/0779hcp00lkp7k.pdf",
+        "https://announcements.asx.com.au/asxpdf/20261118/pdf/076rt19h37fhr3.pdf"
+      ],
+      "content_hash": "c049b8e099ecc72f872ad02232e1472caaad485e18728b8bd7eff8d4b24eb6ce",
+      "date_published": "2026-12-11T19:18:17+09:00",
+      "date_modified": "2026-12-11T19:18:17+09:00"
+    },
+    {
       "id": "eum-en-2026-12-10-tallebung-tin-definitive-study-mine-plan",
       "slug": "tallebung-tin-definitive-study-mine-plan",
       "title": "Sky Metals tests a larger Tallebung mine plan as Ausenco starts definitive study",
