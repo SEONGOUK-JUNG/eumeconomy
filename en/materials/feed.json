@@ -12,6 +12,88 @@
   ],
   "items": [
     {
+      "id": "eum-en-2026-12-12-tecomatlan-antimony-first-settlement",
+      "slug": "tecomatlan-antimony-first-settlement",
+      "title": "How Trafigura will pay for Tecomatlán’s first antimony concentrate shipments",
+      "summary": "The first contract from the Mexican plant covers 50 wet tonnes. Payment depends on delivery, verified antimony content and final pricing.",
+      "author": {
+        "name": "BRIDGE GROUP",
+        "name_ko": "브릿지그룹"
+      },
+      "authors": [
+        {
+          "name": "BRIDGE GROUP",
+          "name_ko": "브릿지그룹"
+        }
+      ],
+      "content_html": "<p>Stibcorp, the Mexican subsidiary of Antimony Resources, has agreed to sell the first concentrate from the Tecomatlán plant in Puebla to Trafigura Mexico. The binding agreement covers about 50 wet metric tonnes, with a tolerance of 10% above or below the contracted tonnage, according to a December 9 announcement to the Australian Securities Exchange. The seller plans to deliver 30 wet tonnes in December 2026 and 20 in January 2027 to a nominated warehouse in Manzanillo. <a href=\"https://api.investi.com.au/api/announcements/ant/8ccc1d7f-851.pdf\" rel=\"noopener noreferrer\">ASX announcement</a></p>\n<p>The shipment schedule translates to 60% of the nominal volume in December and 40% in January. The tolerance implies a total range of 45 to 55 wet tonnes. None of these figures specifies the weight of payable antimony. Moisture contributes to wet weight, and the seller’s invoice depends on benchmark prices and antimony content verified through independent sampling and assay. The company said it did not expect revenue from the first sale to be material.</p>\n<h2>Delivery starts the payment process</h2>\n<p>The contract transfers title and risk when the seller delivers the concentrate at Impala Manzanillo under the stated DAP terms. The seller must arrange transport from the plant to the warehouse. A production batch at Tecomatlán and a delivered lot at the warehouse therefore mark different points in the transaction.</p>\n<p>Trafigura must make an initial payment of up to 90% of the estimated value within five business days of delivery. Final settlement is due within five business days after final weights, assays and prices are known. The disclosed terms allow a margin adjustment if the provisional value changes materially before settlement.</p>\n<p>For commodity buyers, the arrangement illustrates why a headline price per tonne of antimony cannot be multiplied by the wet tonnage of a concentrate shipment. The calculation begins with the independently established quantity and grade. The contract then ties payment to the payable antimony content and the specified benchmark prices. The contract provides for zero payment below a minimum antimony grade and deducts treatment and logistics charges. Without the measured data for a delivered lot, a revenue estimate based on benchmark metal prices gives a misleading impression of precision.</p>\n<h2>Future sales depend on a steady supply of feed</h2>\n<p>The concentrate came from a proof-of-concept run using third-party feed. The ability to accept such material lets the company test regional processing while it advances its Los Lirios exploration project. The plant also depends on independent suppliers for a steady supply of suitable feed. The economics of future runs depend on acquisition costs, plant recovery, logistics and the terms on which the concentrate is sold.</p>\n<p>The contract secures a buyer for the first parcels, subject to its terms. Accepted deliveries, completed settlements, repeat orders and a steady feed supply would show whether the business can continue. A plant can produce a good initial lot from a selected feed source and still need substantial work to keep the concentrate within specification as the mix of incoming ore changes.</p>",
+      "content_text": "Stibcorp, the Mexican subsidiary of Antimony Resources, has agreed to sell the first concentrate from the Tecomatlán plant in Puebla to Trafigura Mexico. The binding agreement covers about 50 wet metric tonnes, with a tolerance of 10% above or below the contracted tonnage, according to a December 9 announcement to the Australian Securities Exchange. The seller plans to deliver 30 wet tonnes in December 2026 and 20 in January 2027 to a nominated warehouse in Manzanillo. ASX announcement The shipment schedule translates to 60% of the nominal volume in December and 40% in January. The tolerance implies a total range of 45 to 55 wet tonnes. None of these figures specifies the weight of payable antimony. Moisture contributes to wet weight, and the seller’s invoice depends on benchmark prices and antimony content verified through independent sampling and assay. The company said it did not expect revenue from the first sale to be material. Delivery starts the payment process The contract transfers title and risk when the seller delivers the concentrate at Impala Manzanillo under the stated DAP terms. The seller must arrange transport from the plant to the warehouse. A production batch at Tecomatlán and a delivered lot at the warehouse therefore mark different points in the transaction. Trafigura must make an initial payment of up to 90% of the estimated value within five business days of delivery. Final settlement is due within five business days after final weights, assays and prices are known. The disclosed terms allow a margin adjustment if the provisional value changes materially before settlement. For commodity buyers, the arrangement illustrates why a headline price per tonne of antimony cannot be multiplied by the wet tonnage of a concentrate shipment. The calculation begins with the independently established quantity and grade. The contract then ties payment to the payable antimony content and the specified benchmark prices. The contract provides for zero payment below a minimum antimony grade and deducts treatment and logistics charges. Without the measured data for a delivered lot, a revenue estimate based on benchmark metal prices gives a misleading impression of precision. Future sales depend on a steady supply of feed The concentrate came from a proof-of-concept run using third-party feed. The ability to accept such material lets the company test regional processing while it advances its Los Lirios exploration project. The plant also depends on independent suppliers for a steady supply of suitable feed. The economics of future runs depend on acquisition costs, plant recovery, logistics and the terms on which the concentrate is sold. The contract secures a buyer for the first parcels, subject to its terms. Accepted deliveries, completed settlements, repeat orders and a steady feed supply would show whether the business can continue. A plant can produce a good initial lot from a selected feed source and still need substantial work to keep the concentrate within specification as the mix of incoming ore changes.",
+      "url": "https://eumeconomy.com/en/materials/tecomatlan-antimony-first-settlement/",
+      "original_url": "https://eumeconomy.com/en/materials/tecomatlan-antimony-first-settlement/",
+      "tags": [
+        "Tecomatlán",
+        "Trafigura",
+        "concentrate offtake",
+        "assay"
+      ],
+      "material_tags": [
+        "Tecomatlán",
+        "Trafigura",
+        "concentrate offtake",
+        "assay"
+      ],
+      "category": "Critical Minerals",
+      "kind": "analysis",
+      "article_type": "analysis",
+      "article_type_label": "ANALYSIS",
+      "source_urls": [
+        "https://api.investi.com.au/api/announcements/ant/8ccc1d7f-851.pdf"
+      ],
+      "content_hash": "6558fd2b0f0db143ab7b31db357c286c1cdcabeead7c4779b8fa1b8b86938df5",
+      "date_published": "2026-12-12T19:07:28+09:00",
+      "date_modified": "2026-12-12T19:07:28+09:00"
+    },
+    {
+      "id": "eum-en-2026-12-12-reecycle-duncan-mixed-oxide",
+      "slug": "reecycle-duncan-mixed-oxide",
+      "title": "REEcycle produces its first mixed rare earth oxide in Oklahoma",
+      "summary": "The first batch could give potential buyers material to test. Commercial supply depends on consistent recovery, access to scrap magnets and downstream separation.",
+      "author": {
+        "name": "BRIDGE GROUP",
+        "name_ko": "브릿지그룹"
+      },
+      "authors": [
+        {
+          "name": "BRIDGE GROUP",
+          "name_ko": "브릿지그룹"
+        }
+      ],
+      "content_html": "<p>REEcycle said on December 11 that it had produced mixed rare earth oxide at its demonstration plant in Duncan, Oklahoma, using material recovered from discarded permanent magnets. In an exhibit filed with the US Securities and Exchange Commission, the company put the plant’s potential output at up to 12 tonnes a year at full operation. The first batch could be used for buyer testing. Continued runs would let REEcycle measure how consistently the plant can produce the oxide. The release did not disclose the size of the first batch or a commercial shipment schedule. <a href=\"https://www.sec.gov/Archives/edgar/data/2079013/000182912626013390/hallchadwickacq_ex99-1.htm\" rel=\"noopener noreferrer\">Company filing</a></p>\n<h2>What buyers need to know about the oxide</h2>\n<p>REEcycle identified neodymium, praseodymium, dysprosium and terbium in the recovered material. Its filing cited earlier technical work showing roughly 92% net rare earth recovery and a mixed oxide product with 98% purity. The distinction between recovery and purity matters for a supply agreement. Recovery measures the share of target material that reaches the product. Purity describes the product itself. A separator buying mixed oxide also needs the distribution of individual elements and the identity of residual impurities, because both affect the yield and cost of making separate oxides.</p>\n<p>For a magnet manufacturer, a tonne of mixed oxide cannot be booked as a tonne of qualified magnet feed. The mixed product needs a downstream route into the chemical and physical forms required by the eventual customer. Before contracting, a buyer needs to know who undertakes each conversion, which party absorbs losses and how the price reflects the composition of each lot. The filing did not name a customer or disclose an offtake agreement.</p>\n<h2>What the demonstration can establish</h2>\n<p>The company’s earlier technical results and its expected annual capacity answer different questions. A buyer has to see both stable product assays and sustained throughput before treating the plant as a regular supplier. A material balance for consecutive runs would show whether recovery holds when feed composition changes. A record of downtime and rejected lots would help buyers estimate how much conforming oxide can actually be delivered.</p>\n<p>REEcycle said it had developed equipment to remove magnets from discarded hard drives. That would address a different constraint from chemical recovery. A recycler can have a process that works on sorted magnets yet struggle to secure enough usable scrap at a cost that covers collection, dismantling and transport. Contracts with dismantlers and operators that retire drives can make feedstock volumes more predictable. The protocols for handling magnets of different grades then determine whether those volumes can be processed without adding costly sorting or blending.</p>\n<p>Under a US government award, REEcycle may receive reimbursement of up to approximately $5.1 million for eligible expenses. <a href=\"https://www.sec.gov/Archives/edgar/data/2079013/000182912626013390/hallchadwickacq_8k.htm\" rel=\"noopener noreferrer\">Form 8-K</a> The proposed merger with Hall Chadwick Acquisition Corp. remains a separate transaction and was described as pending. For buyers evaluating the Oklahoma operation, three pieces of evidence would carry more weight than the opening batch: repeat assays on independently sampled lots, evidence of regular magnet collection, and an identified route from mixed oxide into a qualified downstream product.</p>",
+      "content_text": "REEcycle said on December 11 that it had produced mixed rare earth oxide at its demonstration plant in Duncan, Oklahoma, using material recovered from discarded permanent magnets. In an exhibit filed with the US Securities and Exchange Commission, the company put the plant’s potential output at up to 12 tonnes a year at full operation. The first batch could be used for buyer testing. Continued runs would let REEcycle measure how consistently the plant can produce the oxide. The release did not disclose the size of the first batch or a commercial shipment schedule. Company filing What buyers need to know about the oxide REEcycle identified neodymium, praseodymium, dysprosium and terbium in the recovered material. Its filing cited earlier technical work showing roughly 92% net rare earth recovery and a mixed oxide product with 98% purity. The distinction between recovery and purity matters for a supply agreement. Recovery measures the share of target material that reaches the product. Purity describes the product itself. A separator buying mixed oxide also needs the distribution of individual elements and the identity of residual impurities, because both affect the yield and cost of making separate oxides. For a magnet manufacturer, a tonne of mixed oxide cannot be booked as a tonne of qualified magnet feed. The mixed product needs a downstream route into the chemical and physical forms required by the eventual customer. Before contracting, a buyer needs to know who undertakes each conversion, which party absorbs losses and how the price reflects the composition of each lot. The filing did not name a customer or disclose an offtake agreement. What the demonstration can establish The company’s earlier technical results and its expected annual capacity answer different questions. A buyer has to see both stable product assays and sustained throughput before treating the plant as a regular supplier. A material balance for consecutive runs would show whether recovery holds when feed composition changes. A record of downtime and rejected lots would help buyers estimate how much conforming oxide can actually be delivered. REEcycle said it had developed equipment to remove magnets from discarded hard drives. That would address a different constraint from chemical recovery. A recycler can have a process that works on sorted magnets yet struggle to secure enough usable scrap at a cost that covers collection, dismantling and transport. Contracts with dismantlers and operators that retire drives can make feedstock volumes more predictable. The protocols for handling magnets of different grades then determine whether those volumes can be processed without adding costly sorting or blending. Under a US government award, REEcycle may receive reimbursement of up to approximately $5.1 million for eligible expenses. Form 8-K The proposed merger with Hall Chadwick Acquisition Corp. remains a separate transaction and was described as pending. For buyers evaluating the Oklahoma operation, three pieces of evidence would carry more weight than the opening batch: repeat assays on independently sampled lots, evidence of regular magnet collection, and an identified route from mixed oxide into a qualified downstream product.",
+      "url": "https://eumeconomy.com/en/materials/reecycle-duncan-mixed-oxide/",
+      "original_url": "https://eumeconomy.com/en/materials/reecycle-duncan-mixed-oxide/",
+      "tags": [
+        "magnet recycling",
+        "scrap collection",
+        "oxide qualification"
+      ],
+      "material_tags": [
+        "magnet recycling",
+        "scrap collection",
+        "oxide qualification"
+      ],
+      "category": "Rare Earths",
+      "kind": "analysis",
+      "article_type": "analysis",
+      "article_type_label": "ANALYSIS",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2079013/000182912626013390/hallchadwickacq_ex99-1.htm"
+      ],
+      "content_hash": "2dbb727182cac7bc2bf477d24b22c5789cb1339202a0742deecebc8455c14059",
+      "date_published": "2026-12-12T19:07:28+09:00",
+      "date_modified": "2026-12-12T19:07:28+09:00"
+    },
+    {
       "id": "eum-en-2026-12-11-vianode-graphite-scale-up",
       "slug": "vianode-graphite-scale-up",
       "title": "Vianode’s graphite projects gain EU strategic status amid Canadian expansion",
