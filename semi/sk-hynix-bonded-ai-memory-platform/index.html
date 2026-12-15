@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html lang="ko"><head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>SK하이닉스, AI 메모리 맞춤 설계 구상…공통 셀에 용도별 주변회로 — 이음경제</title>
+<meta content="g1yldNaxZhZ8k-BFagpBOsNjGVznRvVfxFYkIgbyjww" name="google-site-verification"/>
+<meta content="526682097874d135e3b99769b149471ebae4629e" name="naver-site-verification"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Noto+Sans+KR:wght@400;500;700;900&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="/static/logo/favicon.ico?v=8d6f93d98918b5" rel="icon" sizes="any"/>
+<link href="/static/logo/icon-192.png?v=8d6f93d98918b5" rel="icon" sizes="192x192" type="image/png"/>
+<link href="/static/logo/icon-512.png?v=8d6f93d98918b5" rel="icon" sizes="512x512" type="image/png"/>
+<link href="/static/logo/apple-touch-icon.png?v=8d6f93d98918b5" rel="apple-touch-icon"/>
+<link href="/manifest.webmanifest" rel="manifest"/>
+<meta content="이음경제" name="apple-mobile-web-app-title"/>
+<link href="/static/style-8d6f93d98918b5.css" rel="stylesheet"/>
+<link href="/rss.xml" rel="alternate" title="이음경제" type="application/rss+xml"/>
+<style id="title-search-style">.eum-title-search{margin:0;padding:3px max(16px,calc((100% - 1240px)/2));display:flex;align-items:center;gap:8px;background:#123d4c;color:#c9dcdf;box-sizing:border-box;border-top:1px solid #264e5c;font:12px/1.3 sans-serif}.eum-title-search label{white-space:nowrap;font-weight:600}.eum-title-search input{flex:1;min-width:0;height:24px;padding:2px 8px;border:1px solid #466471;border-radius:2px;background:#204956;color:#edf5f6;font:inherit;box-sizing:border-box}.eum-title-search input::placeholder{color:#b5cbd0}.eum-title-search button{height:24px;padding:2px 13px;border:1px solid #466471;border-radius:2px;background:#204956;color:#edf5f6;font:inherit;cursor:pointer}.eum-title-search input:focus{outline:1px solid #34b5a8;outline-offset:0}body.reading .eum-title-search{display:none!important}</style><meta content="SK하이닉스가 IEDM에서 셀과 주변회로를 별도 웨이퍼에서 제조해 결합하는 AI 메모리 전략을 제시했다. 공통 셀 기반을 활용하면서 주변회로를 용도에 맞추는 구상으로, 제품별 비용은 접합 후 수율과 검증 범위에 달려 있다." name="description"/><meta content="summary_large_image" name="twitter:card"/><meta content="SK하이닉스, AI 메모리 맞춤 설계 구상…공통 셀에 용도별 주변회로" name="twitter:title"/><meta content="SK하이닉스가 IEDM에서 셀과 주변회로를 별도 웨이퍼에서 제조해 결합하는 AI 메모리 전략을 제시했다. 공통 셀 기반을 활용하면서 주변회로를 용도에 맞추는 구상으로, 제품별 비용은 접합 후 수율과 검증 범위에 달려 있다." name="twitter:description"/><meta content="https://eumeconomy.com/static/og/semi-sk-hynix-bonded-ai-memory-platform.png?v=8d6f93d98918b5" name="twitter:image"/><meta content="article" property="og:type"/><meta content="이음경제" property="og:site_name"/><meta content="SK하이닉스, AI 메모리 맞춤 설계 구상…공통 셀에 용도별 주변회로" property="og:title"/><meta content="SK하이닉스가 IEDM에서 셀과 주변회로를 별도 웨이퍼에서 제조해 결합하는 AI 메모리 전략을 제시했다. 공통 셀 기반을 활용하면서 주변회로를 용도에 맞추는 구상으로, 제품별 비용은 접합 후 수율과 검증 범위에 달려 있다." property="og:description"/><meta content="https://eumeconomy.com/semi/sk-hynix-bonded-ai-memory-platform/" property="og:url"/><meta content="https://eumeconomy.com/static/og/semi-sk-hynix-bonded-ai-memory-platform.png?v=8d6f93d98918b5" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="ko_KR" property="og:locale"/><meta content="2026-12-15T19:24:29+09:00" property="article:published_time"/><meta content="2026-12-15T19:24:29+09:00" property="article:modified_time"/><meta content="반도체" property="article:section"/><meta content="이음경제" property="article:author"/><meta content="SK하이닉스" property="article:tag"/><meta content="IEDM" property="article:tag"/><meta content="메모리" property="article:tag"/><meta content="웨이퍼 접합" property="article:tag"/><meta content="DTCO" property="article:tag"/><meta content="STCO" property="article:tag"/><link href="https://eumeconomy.com/semi/sk-hynix-bonded-ai-memory-platform/" rel="canonical"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "SK하이닉스, AI 메모리 맞춤 설계 구상…공통 셀에 용도별 주변회로", "description": "SK하이닉스가 IEDM에서 셀과 주변회로를 별도 웨이퍼에서 제조해 결합하는 AI 메모리 전략을 제시했다. 공통 셀 기반을 활용하면서 주변회로를 용도에 맞추는 구상으로, 제품별 비용은 접합 후 수율과 검증 범위에 달려 있다.", "datePublished": "2026-12-15T19:24:29+09:00", "dateModified": "2026-12-15T19:24:29+09:00", "inLanguage": "ko-KR", "isAccessibleForFree": true, "articleSection": "반도체", "image": ["https://eumeconomy.com/static/og/semi-sk-hynix-bonded-ai-memory-platform.png"], "author": {"@type": "Organization", "name": "이음경제", "url": "https://eumeconomy.com/policy/about/"}, "publisher": {"@type": "NewsMediaOrganization", "@id": "https://eumeconomy.com/#org", "name": "이음경제", "url": "https://eumeconomy.com", "logo": {"@type": "ImageObject", "url": "https://eumeconomy.com/static/logo/logo.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://eumeconomy.com/semi/sk-hynix-bonded-ai-memory-platform/"}}</script></head><body><div class="util"><div class="wrap"><span>세계경제 주요 뉴스를 분석해 전하는 경제신문</span>
+<span class="mono">등록 전남광주,아00793 · 발행 2026-12-15 19:24:29</span></div></div>
+<div class="mast"><div class="wrap">
+<a aria-label="이음경제" class="title" href="/"><img alt="이음경제" src="/static/logo/logo-on-dark-2x.png?v=8d6f93d98918b5"/></a>
+<div class="edition">2026년 11월 02일</div>
+</div></div><nav class="sec"><div class="wrap"><a class="on" href="/world/">세계경제</a><a href="/asia/">아시아경제</a><a href="/korea/">한국경제</a><a href="/china/">중국경제</a><a href="/materials/">원자재</a><a href="/macro/">환율·금리</a><a href="/trade/">무역·공급망</a><a href="/beauty/">K-뷰티</a><a href="/semi/">반도체</a><a href="/market/">시세</a><a href="/feature/">특집</a><a class="materials-en-link" href="/en/materials/" lang="en" style="display:inline-flex;align-items:center;flex:none;white-space:nowrap;padding:7px 11px;border:1px solid #16938a;border-radius:3px;font:700 13px/1.4 sans-serif;text-decoration:none">Materials · EN</a><span class="navpub">발행 2026-11-02 10:40:01 KST</span></div></nav><form class="eum-title-search" role="search" action="/search/" method="get"><label for="eum-title-q">기사 검색</label><input id="eum-title-q" name="q" type="search" placeholder="제목으로 지난 기사 찾기" aria-label="기사 제목 검색"><button type="submit">검색</button></form><div class="term-slot" data-term=""></div>
+<main><div class="wrap"><article class="article">
+<header><span class="k">반도체</span>
+<h1>SK하이닉스, AI 메모리 맞춤 설계 구상…공통 셀에 용도별 주변회로</h1>
+<ul class="sub"><li>IEDM 기조연설에서 웨이퍼 접합 기반 전략 공개</li><li>설계·기술 공동 최적화의 속도 개선 사례 제시</li><li>고객 시스템 요구에 맞춘 회로 구성 구상</li><li>양산에서 접합 수율과 패키지 검증이 비용 좌우</li></ul>
+<div class="by"><span class="bn">이음경제</span>
+<span>2026-12-15 19:24:29 발행</span>
+</div></header>
+<div class="srcbox big">
+<div><b>표본</b> SK하이닉스의 IEDM 기조연설 요약과 12월 10일 물리 AI 메모리 기술 자료</div>
+<div><b>기준일</b> 2026년 12월 14일 미국 현지 IEDM 기조연설, 12월 15일 SK하이닉스 뉴스룸 공개</div>
+<div><b>분석 방법</b> 전송 속도와 작업 시간 개선은 회사가 제시한 연구 결과로 인용했다. 데이터 이동과 수율에 관한 설명은 생산 구조의 조건을 분석한 것으로 제품 실적과 구분했다.</div>
+<div><b>출처</b><ul><li><a href="https://news.skhynix.com/en/keynote-speech-in-iedm-2026/" rel="nofollow noopener" target="_blank">https://news.skhynix.com/en/keynote-speech-in-iedm-2026/</a></li><li><a href="https://news.skhynix.com/en/tech-note-series-ep4/" rel="nofollow noopener" target="_blank">https://news.skhynix.com/en/tech-note-series-ep4/</a></li></ul></div>
+</div>
+<div class="bd"><p>SK하이닉스가 메모리 셀과 주변회로를 별도 웨이퍼에서 제조한 뒤 결합해 용도에 따라 제품을 구성하는 AI 메모리 전략을 공개했다. 손윤익 부사장은 미국 현지시간 14일 국제전자소자회의(IEDM)에서 이 전략을 발표했다. SK하이닉스가 15일 공개한 연설 내용에 따르면 소자·공정·회로 설계를 함께 최적화한 경우 트랜지스터만 개선했을 때보다 메모리의 최대 입출력 속도가 약 15% 높았다.</p>
+<p>같은 웨이퍼에서 셀과 주변회로를 제조하면 두 부분이 함께 견딜 수 있는 공정을 선택해야 한다. 별도로 제조하면 셀 쪽은 저장밀도와 원가에 맞추고, 주변회로는 필요한 데이터 속도와 소비전력에 맞춰 설계하는 폭이 넓어진다. 별도 웨이퍼 제조에 드는 비용과 접합 후 검사비를 감안하면, 양산 원가는 웨이퍼 한 쌍에서 출하할 수 있는 칩 수에 달려 있다. <a href="https://news.skhynix.com/en/keynote-speech-in-iedm-2026/">SK하이닉스 IEDM 발표</a></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>발표의 비교</th>
+<th>개선 대상 또는 구상</th>
+<th>비교 범위</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>설계·기술 공동 최적화</td>
+<td>메모리 최대 입출력 속도 약 15% 향상</td>
+<td>트랜지스터만 개선한 경우와 비교</td>
+</tr>
+<tr>
+<td>설계 작업에 AI 적용</td>
+<td>DTCO 작업 시간 약 35% 단축</td>
+<td>회사가 기조연설에서 제시한 비교</td>
+</tr>
+<tr>
+<td>시스템·기술 공동 최적화</td>
+<td>공통 셀과 용도별 주변회로 결합</td>
+<td>회사가 제시한 통합 플랫폼 구상</td>
+</tr>
+</tbody>
+</table></div>
+<h2>셀과 주변회로를 별도 제조…고온 공정 제약 완화</h2>
+<p>셀은 데이터를 저장하고 주변회로는 셀에 기록하거나 저장된 데이터를 읽어 외부로 전달한다. 저장 셀을 만들기 위해 고온 공정을 거치면 같은 웨이퍼에서 만든 주변회로도 그 온도를 견뎌야 한다. 회로 성능을 높이는 데 적합한 재료나 구조가 있어도 그 온도에서 요구 특성이 유지되는 조합이어야 제품에 적용한다. 두 부분을 각각 제조하면 주변회로를 개선하기 위해 셀 공정 순서를 모두 바꾸는 부담을 줄이고, 셀의 밀도를 높이는 과정도 주변회로의 공정 제약에서 일부 벗어난다.</p>
+<p>회사는 D램에서 수직 게이트 D램 셀 위에 주변회로를 결합하는 구조를, 낸드에서는 셀 아래에 주변회로를 두는 4D 낸드에 웨이퍼 접합을 적용하는 방식을 소개했다. 두 예는 접합을 이용한다는 점이 같고 회로의 위치와 데이터 저장 구조는 다르다. D램에서는 데이터를 자주 읽고 쓰는 회로와 셀 사이의 연결이 제품 성능에 영향을 준다. 낸드는 여러 층에 배열된 셀을 구동해야 해 필요한 회로의 전압과 동작 방식이 다르다. 같은 접합 방법을 쓴다고 해서 두 제품이 같은 설비 조건과 검사 기준으로 양산되는 것은 아니다.</p>
+<p>접합을 이용해 주변회로의 공정 선택 폭을 넓혀도 로직 반도체의 공정을 그대로 옮기는 데에는 제약이 있다. 메모리 주변에는 많은 회로를 제한된 면적에 넣어야 하며 서로 다른 전압으로 동작하는 소자가 함께 들어간다. 낮은 전압에서 동작하는 데이터 경로에 적합한 소자와 높은 전압이 필요한 회로에 적용할 소자의 특성이 다르므로, 한 종류의 트랜지스터 개선이 모든 회로에 같은 효과를 내지 않는다. 회사가 언급한 금속 게이트 교체 공정과 핀펫의 활용도 이런 면적·전압·신뢰성 조건 안에서 결정된다.</p>
+<p>셀과 주변회로를 다른 웨이퍼에서 제조하면 두 부분 사이에 새로운 물리적 경계도 생긴다. 회로를 설계할 때는 신호가 접합면을 통과하는 위치와 연결 개수, 전원과 신호 배치까지 함께 정한다. 특정 제품의 주변회로를 개발하면서 셀 쪽 접속의 위치나 신호 정의를 바꾸면 공통 셀을 재사용할 수 있는 범위가 줄어든다. 여러 제품이 같은 셀 웨이퍼를 쓰려면 접속 방식을 먼저 정하고, 그 범위에서 주변회로 성능을 개선해야 한다. 별도 제조가 주는 공정상의 선택 폭을 양산 제품에 적용하려면 이 설계상의 제약을 해결해야 한다.</p>
+<h2>소자·공정·설계 공동 최적화…최대 입출력 속도 약 15% 향상</h2>
+<p>회사 발표에서 약 15%의 입출력 속도 개선 폭은 트랜지스터만 개선한 경우와 설계·기술 공동 최적화(DTCO)를 적용한 경우의 비교다. 데이터는 트랜지스터와 여러 회로, 금속 배선을 거쳐 움직인다. 스위치가 빨라져도 이어진 배선의 저항과 부하가 크면 필요한 시점까지 신호가 도달하지 않는다. 같은 셀에서 데이터를 읽어 내는 시간을 줄여도 그 뒤에 연결된 회로가 정보를 받아 전송하는 속도가 충분하지 않으면 제품의 처리속도는 앞 단계의 개선 폭보다 작다. 전송 경로 전체를 함께 설계하는 이유다.</p>
+<p>여러 신호를 한꺼번에 처리하는 회로를 추가하는 경우에도 비용이 생긴다. 한 경로의 동작 속도를 높일 때보다 데이터를 여러 경로로 나누는 방법이 효율적인 설계가 있고, 늘어난 배선과 회로를 배치하기 위해 칩 면적이 더 필요한 설계도 있다. 회로 면적이 커지면 한 장의 웨이퍼에서 만들 수 있는 칩 수가 줄고, 데이터 이동이 빨라져도 일정 시간 동안 사용하는 전력이 높아지면 냉각에 추가 비용이 든다. 회사가 제시한 연구 비교를 사업에 적용할 때는 같은 면적이나 전력 조건에서 얻은 성능인지가 중요하다.</p>
+<p>회사는 설계·기술 공동 최적화 작업에 AI를 적용해 소요 시간을 약 35% 줄인 사례도 들었다. 이 수치는 메모리 생산이나 고객의 AI 서비스 처리시간과는 별도의 비교다. 개발 업무에서 설계 후보를 탐색하는 시간이 줄면 같은 기간에 검토할 후보를 늘리거나 일부 개발 인력을 다음 프로젝트에 배치할 여지가 생긴다. 그러나 실제 회로를 제조하고 측정한 뒤 신뢰성 데이터를 수집하는 데 드는 시간이 별도로 남는다. 설계 작업의 일부를 줄인 비율과 제품 개발 전체 일정을 줄인 비율을 같게 놓으면 신규 제품의 매출 인식 시점을 앞당겨 계산하게 된다.</p>
+<p>따라서 전송 속도의 개선이 상업 제품에 어떤 의미인지는 비교 대상의 범위를 맞출 때 분명해진다. 공정과 설계가 바뀐 칩이 기존 칩과 같은 전력 한도에서 동작하는지, 같은 용량의 데이터를 같은 패키지 조건에서 전송하는지에 따라 수요기업이 얻는 효과가 달라진다. 특정 경로의 최대 속도와 실제로 여러 경로를 동시에 쓰는 동안 계속 유지한 속도도 구분한다. 샘플 테스트의 수치가 고객의 가속기와 연결된 상태에서 확인되면 소자 단위의 개선을 시스템 설계에 반영할 수 있다.</p>
+<h2>공통 셀의 규모와 전용 회로의 개발비…접합 후 양품이 손익 결정</h2>
+<p>공통 셀을 여러 용도에 공급하면 셀 생산량을 한곳에 모아 장비와 생산 조건을 반복해서 활용한다. 시스템별 성능 차이는 주변회로와 데이터 전송 구조에서 구현한다. 제조업체는 작은 주문마다 셀의 저장 구조와 공정을 새로 개발할 부담을 줄이는 대신, 주변회로 제품군의 설계와 검사 비용을 따로 부담한다. 동일한 셀을 쓰는 제품들의 수요가 서로 다르게 움직이면 같은 기반으로 생산계획을 일부 조정하는 데 이점이 있다. 이 이점은 셀과 맞물리는 주변회로가 제때 공급될 때 실현된다.</p>
+<p>웨이퍼 접합의 경제성은 접합 이전에 각각 확보한 양품 비율과 접합 공정에서 추가로 발생하는 불량을 모두 반영해야 한다. 셀과 회로가 결합할 위치 가운데 한쪽에 결함이 있는 경우 완성품 검사를 통과하기 어렵다. 양쪽 모두 양호한 위치에서도 정렬이나 접합 과정에서 결함이 생기면 판매 가능한 수량이 줄어든다. 접합 전에는 각 웨이퍼가 정상적으로 동작하는지를 확인하고, 접합 후에는 두 부분을 함께 작동시켜 연결에 문제가 없는지 검사한다. 같은 웨이퍼 수를 투입해도 이 검사에서 탈락하는 비율이 높으면 칩 1개에 배분하는 비용이 늘어난다.</p>
+<p>수율을 개선하는 노력과 제품 주문을 맞추는 노력도 연결된다. 셀 생산은 안정적이지만 특정 주변회로의 초기 생산에서 불량이 많으면 필요한 회로 웨이퍼를 더 만들어야 한다. 불량 원인을 찾아 공정을 조정하는 동안 셀 웨이퍼가 재고로 쌓이고, 해당 셀을 쓸 수 있는 다른 제품의 생산 일정까지 조정할 수 있다. 반대로 주변회로의 수율이 좋아도 공통 셀 생산량을 확보하지 못하면 여러 제품의 출하가 함께 줄어든다. 플랫폼의 장점인 자원 공유는 수율이 낮거나 공급이 부족한 공정의 영향이 여러 제품에 미치는 구조이기도 하다.</p>
+<p>제품별 주변회로를 어디까지 다르게 구성할지도 원가를 바꾼다. 구매자마다 성능 목표가 달라도 공통 회로를 선택하고 동작 조건을 조정하는 범위에서 요구를 만족시키면 개발비를 여러 주문에서 회수한다. 고객마다 접속 구조와 전력 조건까지 바꾸면 같은 셀을 쓰더라도 회로 설계와 신뢰성 평가의 비용이 주문별로 생긴다. 주문량이 작으면 칩 한 개에 돌아가는 전용 회로 개발비가 커진다. 공통 플랫폼이 제공하는 선택지가 많아질수록 제조업체는 어떤 부분을 표준으로 유지할지와 어느 정도 주문을 받아 전용 설계를 시작할지를 결정해야 한다.</p>
+<h2>서버와 기기의 다른 목표…같은 대역폭도 쓰임에 따라 평가</h2>
+<p>SK하이닉스가 제시한 시스템·기술 공동 최적화(STCO)는 평가 범위를 소자와 칩에서 패키지와 고객 시스템까지 넓힌다. 서버용 AI 시스템에서는 가속기가 많은 데이터를 공급받아야 처리 장치를 충분히 쓰며, 큰 모델을 올릴 때는 메모리 용량도 필요하다. 반면 전력 공급과 냉각 용량이 제한된 기기에서는 데이터 이동 속도와 함께 데이터 한 비트를 전송하는 데 드는 에너지가 제품의 동작시간과 발열에 영향을 준다. 같은 메모리 셀을 기반으로 해도 전송 회로를 어느 속도와 전력에서 최적화할지 고객에 따라 달라진다. <a href="https://news.skhynix.com/en/tech-note-series-ep4/">버지니아대 연구진의 물리 AI 메모리 해설</a></p>
+<p>서버 구매자가 대역폭을 중시하더라도 모든 AI 작업의 처리량이 대역폭에 같은 비율로 반응하지 않는다. 가속기가 데이터를 기다리는 작업은 메모리에서 정보를 더 빨리 받으면 같은 장비에서 더 많은 작업을 처리한다. 연산 장치가 먼저 한계에 도달하는 작업은 메모리의 데이터 전송 속도가 높아져도 처리량 개선이 작다. 어느 메모리가 더 경제적인지는 고객이 실제로 수행하는 작업에서 장비 한 대가 일정 시간에 처리한 결과와 전체 전력 사용량을 놓고 비교해야 한다. 메모리 단품의 최고 속도가 시스템 구입 비용을 줄이는 조건은 이런 비교에서 정해진다.</p>
+<p>열은 메모리 칩이 패키지 안에서 얼마나 오래 높은 성능을 유지하는지를 결정한다. 회로가 소비하는 전력이 늘어나고 열이 충분히 빠져나가지 않으면 시스템은 작동 조건을 낮추거나 추가 냉각을 마련한다. 같은 데이터 전송량을 더 적은 전력으로 달성하면 장비 설계자는 냉각과 전력 공급에 쓸 공간과 예산을 다른 곳에 배분할 수 있다. 반대로 웨이퍼 접합으로 칩 내부의 성능을 높였어도 패키지의 동작 온도를 유지하기 어렵다면 고객이 실제로 확보하는 전송량은 테스트의 최고값과 다르다. 시스템 검증에서 소비전력과 장시간 성능을 함께 보는 이유다.</p>
+<p>지연시간은 대역폭과 다른 방향으로 제품 선택에 영향을 준다. 한 번에 많은 데이터를 보내는 방식은 일정 시간에 보낸 총량이 크다. 그러나 짧은 시간에 응답해야 하는 장비에서는 요청한 데이터가 처음 도착할 때까지의 시간과 그 편차도 중요하다. 데이터의 양이 작은 요청을 여러 개 동시에 처리할 때 패키지가 데이터 전송을 배열하는 방식에 따라 평균 속도가 같아도 사용자에게 보이는 응답이 달라진다. 공통 셀에 붙인 주변회로를 달리하려는 구상은 이러한 시스템 조건이 단일 속도 지표에 담기지 않는다는 데서 출발한다.</p>
+<h2>가속기 설계사는 패키지 검증…메모리 업체는 고객별 개발비 관리</h2>
+<p><strong>첫째, AI 가속기 설계사다.</strong> 메모리 제조사와 초기 설계부터 협의할 범위가 넓어진다. 칩의 예상 대역폭만 받아 설계하는 경우와 전력 한도, 패키지에서 배치할 공간, 필요한 용량을 메모리 설계에 함께 반영하는 경우의 개발 일정은 다르다. 뒤늦게 패키지 조건이 바뀌면 주변회로의 전력이나 신호 연결을 수정해야 해 기존 검증 결과의 일부를 다시 확보해야 한다. 고객의 개발 일정과 메모리의 시험 생산을 맞추면 개별 회로의 연구 성과를 시스템에 적용할 때 들어가는 변경 비용을 줄일 수 있다.</p>
+<p><strong>둘째, 메모리 제조사다.</strong> 공통 셀을 쓰면 생산 규모를 키울 수 있지만 고객별 검증에 필요한 인력과 설비는 따로 확보해야 한다. 동일한 조건을 쓰는 제품은 시험 결과와 생산 이력을 재사용하기 쉽다. 주변회로 구조나 접합 조건이 달라지면 온도·전압 변화에서의 동작과 장기 신뢰성 자료를 다시 확보할 범위가 생긴다. 전용 제품이 여러 개일 때는 각 제품의 설계 인력뿐 아니라 패키지 샘플을 만들고 고객과 함께 시험하는 시설의 가용 시간도 개발 일정을 정한다.</p>
+<p><strong>셋째, 소재·장비 공급업체다.</strong> 완성 칩 출하량에 견줘 접합에 필요한 웨이퍼 수가 장비와 소재 수요를 좌우한다. 셀과 주변회로가 같은 웨이퍼에 있던 제품을 별도 웨이퍼로 만들면 각각 필요한 재료와 장비 시간이 생긴다. 기존 생산라인을 함께 활용할 수 있는 공정과 접합을 위해 따로 설비를 마련해야 하는 공정을 구분해야 실제 구매 규모를 계산한다. 접합 공정의 생산성이 낮으면 완성품 출하에 앞서 처리할 웨이퍼가 늘어나 장비의 가동 시간이 길어진다. 이때 추가 장비 투자로 생산을 늘릴지, 먼저 불량을 낮춰 투입량을 줄일지는 개선에 필요한 시간과 고객의 납기 요구가 결정한다.</p>
+<p>접합면에서 발생하는 불량의 성격에 따라서도 투자 우선순위가 달라진다. 두 웨이퍼가 맞닿는 위치가 어긋나 생긴 불량이 많다면 위치 확인과 정렬 공정이 중요하다. 오염이 원인이면 접합에 들어가기 전 표면 검사와 작업 환경을 관리하는 데 더 많은 자원을 투입한다. 최종 검사에서 불량을 찾아낼 수 있어도 이미 두 웨이퍼를 가공하고 접합한 뒤라면 그때까지 투입한 비용이 남는다. 검사 위치를 앞당겨 이전 단계의 손실을 줄이는 편익과 검사를 추가할 때의 비용을 비교하는 이유다. 제조업체가 설계 단계부터 검사 가능한 지점을 확보하면 양산에서 불량 원인을 추적하는 시간도 줄어든다.</p>
+<p>공통 셀을 사용하는 전망에는 생산 설비의 세대교체가 영향을 준다. 새로운 셀을 개발해 밀도를 높이면 웨이퍼당 저장 용량이 늘지만 기존 주변회로와 결합하는 절차와 검증을 다시 거칠 수 있다. 기존 셀의 공급 물량이 크고 플랫폼을 오래 사용할 고객이 있다면 신세대 셀로 모두 바꾸기보다 일정 기간 구세대 공급을 유지해야 한다. 두 셀을 함께 운용할 때는 어느 주변회로에 결합할 수 있는지 관리하고 각 세대에 필요한 생산 능력을 따로 배정한다. 주력 제품의 셀을 교체하는 시점은 신형 소자 성능 외에 플랫폼을 쓰는 여러 고객의 인증 일정에도 좌우된다.</p>
+<p>시스템 구매로 이어지는 단계에서는 샘플 제공 일정과 실제 채택 단계도 구별해야 한다. 가속기 개발사가 패키지를 시험할 수 있도록 시제품을 받는 것과 상업용 시스템에 메모리를 탑재하기로 확정하는 것은 다른 계약 단계다. 고객은 시제품을 받은 뒤 실제 데이터의 흐름과 냉각 조건에서 목표를 달성하는지 확인하고, 그 뒤 필요한 수량과 공급기간을 맞춘다. 제조사는 먼저 제공한 소량 샘플에서 목표 성능이 나온 뒤에도 품질을 일정하게 유지하는 생산능력을 입증해야 한다. 발표에서 설명한 개발 방법을 사업 전망에 적용하려면 샘플 승인과 양산 주문, 출하 실적의 차이를 놓치지 않아야 한다.</p>
+<p>AI의 작업 종류가 빠르게 바뀌면 공급업체가 고객과 일찍 정한 요구도 개발 도중 달라진다. 데이터 저장 용량을 늘려야 할 때와 전송 속도를 높여야 할 때는 같은 변경으로 대응하기 어렵다. 주변회로를 바꾸는 선택지가 있더라도 패키지의 공간, 전력 공급 조건, 가속기의 접속 방식을 함께 수정해야 하는 요구에는 개발비가 추가된다. 고객과 제조사가 변경 가능한 범위를 미리 정하면 적용 범위를 넘어선 요구가 들어왔을 때 기존 개발 일정을 유지할지 별도 제품으로 개발할지 판단할 근거가 생긴다. 맞춤형 플랫폼의 수익은 이런 변경 작업을 얼마나 줄이는지와 제품을 여러 고객에 반복 공급하는 정도의 영향을 받는다.</p>
+<p>회사 발표에서 제시한 다음 단계는 고객 시스템 요구를 초기 개발에 반영하는 통합 메모리 플랫폼이다. 접합 후 수율과 패키지 조건에서의 성능, 고객별 개발비가 공개되면 공통 셀의 장점이 출하 원가와 장비 처리량에 얼마나 반영됐는지 판단할 수 있다.</p></div>
+<div class="tags"><span>SK하이닉스</span><span>IEDM</span><span>메모리</span><span>웨이퍼 접합</span><span>DTCO</span><span>STCO</span></div>
+</article></div></main><footer><div class="wrap">
+<div class="fm"><img alt="이음경제" src="/static/logo/logo-on-dark-2x.png?v=8d6f93d98918b5"/></div>
+<div class="g"><div class=""><b>제호</b> 이음경제(EumEconomy)</div><div class=""><b>등록번호</b> 전남광주,아00793</div><div class=""><b>등록연월일</b> 2026-09-16</div><div class=""><b>발행인·편집인·청소년보호책임자</b> 정성욱</div><div class="full"><b>발행소</b> (우)61947 전남광주통합특별시 서구 상무중앙로 114, 1224호(치평동, 랜드피아)</div><div class=""><b>전화번호</b> 010-2343-0117</div><div class=""><b>이메일</b> news@eumeconomy.com</div><div class="wide"><b>이 판 발행 시각</b> 정성욱 (KST)<a class="room" href="/newsroom/">편집국 ›</a></div></div>
+<div class="ai"><b>AI 활용 고지</b> — 본지 기사에는 취재기자가 쓴 것과 AI가 공개 원자료를 수집·분석해 초고를 쓴 것이 있으며,
+    어느 쪽이든 편집인이 검토한 뒤 게재합니다. 바이라인은 그 기사를 쓴 사람의 이름으로 나갑니다.
+    타 매체의 기사를 번역·요약해 싣지 않으며, 취재하지 않은 인터뷰나 확인되지 않은 가격을 만들지 않습니다.
+    기사마다 출처·기준일·분석 방법을 함께 공개합니다.</div>
+<div class="tiplab">독자 제보 — 숫자가 이상하다고 느끼셨다면</div><form autocomplete="off" class="tipform tf-foot">
+<input name="access_key" type="hidden" value="776f43bf-0d46-4608-831b-79ac3b1bf44a">
+<input name="subject" type="hidden" value="[이음경제] 제보 (판권란)"/>
+<input name="from_name" type="hidden" value="이음경제 제보"/>
+<input aria-hidden="true" class="tf-bot" name="botcheck" tabindex="-1" type="checkbox">
+<input class="tf-msg" maxlength="500" name="message" placeholder="한 줄로 적어 주십시오 — 어느 수치가 어떻게 이상한지" required="" type="text">
+<input class="tf-em" maxlength="120" name="email" placeholder="회신받을 전자우편(선택)" type="email"/>
+<button class="tf-btn" type="submit">보내기</button>
+</input></input></input></form>
+<div class="pol"><b>독자·정책</b><a href="/policy/about/">이음경제 소개</a><a href="/policy/correction/">정정·반론·추후보도 청구</a><a href="/policy/tip/">독자 제보</a><a href="/policy/ad/">광고·협찬</a><a href="/policy/coi/">이해상충과 광고 표시</a><a href="/policy/ai/">AI 활용 원칙</a><a href="/policy/youth/">청소년보호정책</a><a href="/policy/privacy/">개인정보처리방침</a><a href="/policy/terms/">이용약관</a></div>
+<details class="rg"><summary>데이터를 읽는 법 — 본지 기사를 보실 때 알아두실 것 5가지</summary><ul><li><b>기간은 기사마다 다르다</b> 하루 등락을 보는 기사도 있고 두 달·90일 구간을 보는 기사도 있습니다. 기사마다 기준일과 구간을 적어 두었으니 그것을 먼저 보십시오.</li><li><b>보합이 거래 부진은 아니다</b> 직전 집계에서 417개 중 301개가 0.00%였습니다. 고시가가 갱신되지 않은 경우도 보합으로 잡힙니다. 거래량은 원자료에 없습니다.</li><li><b>환율은 시장 중간값이다</b> 은행 고시 환율이나 실제 송금 체결가와 다릅니다. 스프레드가 기사의 소수점 차이보다 큽니다.</li><li><b>원화 환산은 물건값만이다</b> 운임·보험·관세·부가세·통관비가 빠져 있습니다. 실제 수입 원가는 이보다 높습니다.</li><li><b>투자 권유가 아니다</b> 본지는 투자자문업자가 아닙니다. 매수·매도를 권하지 않으며 개별 종목을 평가하지 않습니다.</li><li><b>더 자세히</b> 위 주의사항을 품목 수로 따져 본 해설이 <a href="/data/">데이터 지면</a>에 2건 있습니다.</li></ul></details>
+<p class="cp">© 2026 이음경제. 본지 기사의 무단 전재 및 재배포를 금합니다.
+     시세 데이터 출처: chinanews.kr 수집 원자료.</p>
+</div></footer><script>
+document.addEventListener('submit', async function(ev){
+  var f=ev.target; if(!f.classList || !f.classList.contains('tipform')) return;
+  ev.preventDefault();
+  var b=f.querySelector('.tf-btn'); if(b.disabled) return;
+  b.disabled=true; b.textContent='보내는 중';
+  try{
+    var r=await fetch('https://api.web3forms.com/submit',{method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify(Object.fromEntries(new FormData(f).entries()))});
+    if(!(await r.json()).success) throw 0;
+    f.reset(); b.textContent='받았습니다'; b.classList.add('ok');
+  }catch(err){ b.disabled=false; b.textContent='실패 — 다시'; }
+});
+</script><script>
+document.addEventListener('click', function (ev) {
+  var b = ev.target.closest('[data-more]');
+  if (!b) return;
+  var p = b.closest('.pan');
+  var open = p.classList.toggle('open');
+  b.querySelector('i').textContent = open ? '\u25b4' : '\u25be';
+  b.childNodes[0].nodeValue = open ? '\uc811\uae30 ' : '\ub354 \ubcf4\uae30 ';
+});
+</script>
+<script>
+(function () {
+  var el = document.querySelector('.mast .edition');
+  if (!el) return;
+  try {
+    var g = {};
+    new Intl.DateTimeFormat('ko-KR', {
+      timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit'
+    }).formatToParts(new Date()).forEach(function (p) { g[p.type] = p.value; });
+    if (g.year && g.month && g.day)
+      el.textContent = g.year + '\ub144 ' + g.month + '\uc6d4 ' + g.day + '\uc77c';
+  } catch (e) {}
+})();
+</script>
+<script>
+(function () {
+  var slot = document.querySelector('[data-term]');
+  if (!slot || !window.fetch) return;
+  fetch('/data/term.html', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.text() : ''; })
+    .then(function (t) { if (t) slot.outerHTML = t; })
+    .catch(function () {});
+})();
+</script>
+<script>
+(function(){try{
+  var KEY='eum_hit', today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
+  var first=!localStorage.getItem('eum_seen'); if(first) localStorage.setItem('eum_seen','1');
+  var newToday=localStorage.getItem(KEY)!==today; if(newToday) localStorage.setItem(KEY,today);
+  var ua=navigator.userAgent;
+  var plat=/iPad|Tablet/i.test(ua)?'tablet':(/Mobi|Android|iPhone/i.test(ua)?'mobile':'desktop');
+  var body=JSON.stringify({path:location.pathname,platform:plat,lang:'ko',
+      isNew:first,isNewToday:newToday,ref:document.referrer||''});
+  var url='https://eumeconomy-stats.koreagwangju.workers.dev/hit';
+  if(navigator.sendBeacon){ navigator.sendBeacon(url,new Blob([body],{type:'text/plain'})); }
+  else{ fetch(url,{method:'POST',headers:{'Content-Type':'text/plain'},body:body,keepalive:true}).catch(function(){}); }
+}catch(e){}})();
+</script>
+</body></html>
